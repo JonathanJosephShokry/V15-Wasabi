@@ -29,6 +29,135 @@
     },
 
     {
+      "id": "frank_mcCay",
+      "name": "Frank McCay",
+      "rarity": "________",
+      "packageId": "________",
+      "images": { "iron": "Frank_McCay10.jpg", "bronze": "________", "silver": "________", "pearl": "________", "gold": "________", "jade": "________", "sapphire": "________", "ruby": "________", "emerald": "________", "diamond": "________" }
+    },
+
+    {
+      "id": "isabela_madrigal",
+      "name": "Isabela_Madrigal",
+      "rarity": "________",
+      "packageId": "________",
+      "images": { "iron": "Isabela_Madrigal10.jpg", "bronze": "Isabela_Madrigal20.jpg", "silver": "Isabela_Madrigal30.jpg", "pearl": "Isabela_Madrigal40.jpg", "gold": "________", "jade": "________", "sapphire": "________", "ruby": "________", "emerald": "________", "diamond": "________" }
+    },
+
+    {
+      "id": "James_P._Sullivan",
+      "name": "James_P. Sullivan10",
+      "rarity": "________",
+      "packageId": "________",
+      "images": { "iron": "James_P._Sullivan10.jpg", "bronze": "James_P._Sullivan20.jpg", "silver": "James_P._Sullivan30", "pearl": "James_P._Sullivan40", "gold": "James_P._Sullivan50", "jade": "James_P._Sullivan60", "sapphire": "James_P._Sullivan70", "ruby": "________", "emerald": "________", "diamond": "________" }
+    },
+
+    {
+      "id": "Johnny_Worthington",
+      "name": "Johnny Worthington",
+      "rarity": "________",
+      "packageId": "________",
+      "images": { "iron": "Johnny_Worthington10.jpg", "bronze": "________", "silver": "________", "pearl": "________", "gold": "________", "jade": "________", "sapphire": "________", "ruby": "________", "emerald": "________", "diamond": "________" }
+    },
+
+    {
+      "id": "Julieta_Madrigal10",
+      "name": "Julieta Madrigal",
+      "rarity": "________",
+      "packageId": "________",
+      "images": { "iron": "Julieta_Madrigal10.jpg", "bronze": "Julieta_Madrigal20.jpg", "silver": "________", "pearl": "________", "gold": "________", "jade": "________", "sapphire": "________", "ruby": "________", "emerald": "________", "diamond": "________" }
+    },
+
+    {
+      "id": "______",
+      "name": "______",
+      "rarity": "________",
+      "packageId": "________",
+      "images": { "iron": "________", "bronze": "________", "silver": "________", "pearl": "________", "gold": "________", "jade": "________", "sapphire": "________", "ruby": "________", "emerald": "________", "diamond": "________" }
+    },
+
+    
+    {
+      "id": "félix_madrigal",
+      "name": "Félix Madrigal",
+      "rarity": "________",
+      "packageId": "________",
+      "images": { "iron": "Félix_Madrigal10", "bronze": "Félix_Madrigal20.jpg", "silver": "Félix_Madrigal30.jpg", "pearl": "________", "gold": "________", "jade": "________", "sapphire": "________", "ruby": "________", "emerald": "________", "diamond": "________" }
+    },
+
+    {
+      "id": "don_carlton",
+      "name": "Don Carlton",
+      "rarity": "________",
+      "packageId": "________",
+      "images": { "iron": "Don_Carlton10.jpg", "bronze": "Don_Carlton20.jpg", "silver": "Don_Carlton30.jpg", "pearl": "Don_Carlton40.jpg", "gold": "Don_Carlton50.jpg", "jade": "________", "sapphire": "________", "ruby": "________", "emerald": "________", "diamond": "________" }
+    },
+
+    {
+      "id": "dolores_madrigal",
+      "name": "Dolores Madrigal",
+      "rarity": "________",
+      "packageId": "________",
+      "images": { "iron": "Dolores_Madrigal10.jpg", "bronze": "Dolores_Madrigal20.jpg", "silver": "________", "pearl": "________", "gold": "________", "jade": "________", "sapphire": "________", "ruby": "________", "emerald": "________", "diamond": "________" }
+    },
+
+    {
+      "id": "dean_hardscrabble",
+      "name": "Dean Hardscrabble",
+      "rarity": "________",
+      "packageId": "________",
+      "images": { "iron": "Dean_Hardscrabble10.jpg", "bronze": "Dean_Hardscrabble20.jpg", "silver": "Dean_Hardscrabble30.jpg", "pearl": "________", "gold": "________", "jade": "________", "sapphire": "________", "ruby": "________", "emerald": "________", "diamond": "________" }
+    },
+
+    {
+      "id": "camilo_madrigal",
+      "name": "Camilo Madrigal",
+      "rarity": "________",
+      "packageId": "________",
+      "images": { "iron": "Camilo_Madrigal10.jpg", "bronze": "Camilo_Madrigal20.jpg", "silver": "Camilo_Madrigal30.jpg", "pearl": "________", "gold": "________", "jade": "________", "sapphire": "________", "ruby": "________", "emerald": "________", "diamond": "________" }
+    },
+
+    {
+      "id": "bruno_madrigal",
+      "name": "Bruno Madrigal",
+      "rarity": "legendary",
+      "packageId": "________",
+      "images": { "iron": "Bruno_Madrigal10.jpg", "bronze": "Bruno_Madrigal20.jpg", "silver": "Bruno_Madrigal30.jpg", "pearl": "Bruno_Madrigal40.jpg", "gold": "Bruno_Madrigal50.jpg", "jade": "Bruno_Madrigal60.jpg", "sapphire": "________", "ruby": "________", "emerald": "________", "diamond": "________" }
+    },
+
+    {
+      "id": "art",
+      "name": "Art",
+      "rarity": "rare",
+      "packageId": "________",
+      "images": { "iron": "Art10.jpg", "bronze": "Art20.jpg", "silver": "Art30.jpg", "pearl": "Art40.jpg", "gold": "Art50.jpg", "jade": "Art60.jpg", "sapphire": "Art70.jpg", "ruby": "________", "emerald": "________", "diamond": "________" }
+    },
+
+    {
+      "id": "antonio madrigal",
+      "name": "Antonio Madrigal",
+      "rarity": "common",
+      "packageId": "________",
+      "images": { "iron": "Antonio_Madrigal10.jpg", "bronze": "Antonio_Madrigal20.jpg", "silver": "Antonio_Madrigal30.jpg", "pearl": "Antonio_Madrigal40.jpg", "gold": "Antonio_Madrigal50.jpg", "jade": "________", "sapphire": "________", "ruby": "________", "emerald": "________", "diamond": "________" }
+    },
+
+    {
+      "id": "agustín_madrigal",
+      "name": "Agustín Madrigal",
+      "rarity": "common",
+      "packageId": "________",
+      "images": { "iron": "Agustín_Madrigal10.jpg", "bronze": "Agustín_Madrigal20.jpg", "silver": "Agustín_Madrigal30.jpg", "pearl": "Agustín_Madrigal40.jpg", "gold": "________", "jade": "________", "sapphire": "________", "ruby": "________", "emerald": "________", "diamond": "________" }
+    },
+
+    {
+      "id": "abuela_alma_madrigal",
+      "name": "Abuela Alma Madrigal",
+      "rarity": "legendary",
+      "packageId": "________",
+      "images": { "iron": "Abuela_Alma_Madrigal10.jpg", "bronze": "________", "silver": "________", "pearl": "________", "gold": "________", "jade": "________", "sapphire": "________", "ruby": "________", "emerald": "________", "diamond": "________" }
+    },
+
+    {
       "id": "pumbaa",
       "name": "Pumbaa",
       "rarity": "common",
@@ -2420,7 +2549,7 @@
       "minimumWork": "Study 3 hours",
       "baseSalary": 1,
       "currency": "spice",
-      "unit": "hours",
+      "unit": "minutes",
       "startDate": "01-03-2026",
       "end_date": "01-07-2027",
       "active": true,
@@ -2440,6 +2569,26 @@
         { "work": "50 hours", "salary": 25 }
       ],
       "difficulty": "Medium"
+    },
+    {
+      "id": "proj-study++",
+      "teamId": "team1",
+      "name": "Study++",
+      "description": "Acedemic study on a timer app",
+      "minimumWork": "Study 24 hours",
+      "baseSalary": 18,
+      "currency": "spice",
+      "unit": "minutes",
+      "startDate": "08-11-2026",
+      "end_date": "01-01-2111",
+      "active": false,
+      "projectManagerId": "member_jonathan_joseph",
+      "maxMembers": 7,
+      "rules": ["Use a timer app to track study sessions.", "Any focused study time is counted", "Minimum 24 hours per 10-day cycle."],
+      "bonusSystem": [
+        { "work": "Max 60 hours (for 32 spice)", "salary": 32 }
+      ],
+      "difficulty": "Hard"
     },
     {
       "id": "proj-languages",
@@ -2499,7 +2648,7 @@
       "name": "Tasbe7",
       "description": "Tasbe7 Training",
       "currency": "spice",
-      "unit": "hours",
+      "unit": "min",
       "minimumWork": "30 Minutes",
       "baseSalary": 1,
       "startDate": "01-01-2026",
@@ -2555,7 +2704,7 @@
       "minimumWork": "1 Lesson & 1 Game",
       "baseSalary": 1,
       "currency": "wabi",
-      "unit": "lessons & games",
+      "unit": "lessons",
       "startDate": "15-05-2026",
       "active": true,
       "projectManagerId": "member_antony",
@@ -2577,7 +2726,7 @@
       "minimumWork": "Cook 1 Meal",
       "baseSalary": 1,
       "currency": "wabi",
-      "unit": "meals",
+      "unit": "cooked meals",
       "startDate": "18-08-2026",
       "active": true,
       "projectManagerId": "member_david_michael",
@@ -2590,21 +2739,21 @@
       "difficulty": "Medium"
     },
     {
-      "id": "proj-gym",
+      "id": "proj-pm",
       "teamId": "team1",
-      "name": "Gym",
-      "description": "Eat then workout",
+      "name": "PM",
+      "description": "Be a good PM",
       "currency": "spice",
-      "unit": "days",
-      "minimumWork": "3 meals & 30 min (Everyday)",
-      "baseSalary": 1,
-      "startDate": "12-10-2026",
+      "unit": "deed",
+      "minimumWork": "none",
+      "baseSalary": 0,
+      "startDate": "18-04-2026",
       "active": true,
       "projectManagerId": "member_jonathan_joseph",
-      "maxMembers": 14,
-      "rules": ["___"],
+      "maxMembers": 100,
+      "rules": ["Don't ge banned from your project"],
       "bonusSystem": [
-        { "work": "Max", "salary": 16 }
+        { "work": "1 Deed", "salary": 5 }
       ],
       "difficulty": "Hard"
     }
@@ -2703,6 +2852,7 @@
         { "characterId": "split_token", "chance": "0.1%" }
       ]
     },
+
     {
       "packageId": "atlantis_pack",
       "name": "Atlantis",
