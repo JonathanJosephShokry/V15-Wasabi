@@ -28,134 +28,160 @@
       "images": { "iron": "________", "bronze": "________", "silver": "________", "pearl": "________", "gold": "________", "jade": "________", "sapphire": "________", "ruby": "________", "emerald": "________", "diamond": "________" }
     },
 
-    {
-      "id": "frank_mcCay",
-      "name": "Frank McCay",
-      "rarity": "________",
-      "packageId": "________",
-      "images": { "iron": "Frank_McCay10.jpg", "bronze": "________", "silver": "________", "pearl": "________", "gold": "________", "jade": "________", "sapphire": "________", "ruby": "________", "emerald": "________", "diamond": "________" }
-    },
 
     {
-      "id": "isabela_madrigal",
-      "name": "Isabela_Madrigal",
-      "rarity": "________",
-      "packageId": "________",
-      "images": { "iron": "Isabela_Madrigal10.jpg", "bronze": "Isabela_Madrigal20.jpg", "silver": "Isabela_Madrigal30.jpg", "pearl": "Isabela_Madrigal40.jpg", "gold": "________", "jade": "________", "sapphire": "________", "ruby": "________", "emerald": "________", "diamond": "________" }
+      "id": "tutter_themouse",
+      "name": "Tutter Themouse",
+      "rarity": "rare",
+      "packageId": "tutter_themouse_pack",
+      "images": { "iron": "Tutter_themouse10.jpg", "bronze": "Tutter_themouse20.jpg", "silver": "Tutter_themouse30.jpg", "pearl": "Tutter_themouse40.jpg", "gold": "Tutter_themouse50.jpg", "jade": "Tutter_themouse60.jpg", "sapphire": "Tutter_themouse70.jpg", "ruby": "Tutter_themouse80.jpg", "emerald": "Tutter_themouse90.jpg", "diamond": "Tutter_themouse100.jpg" }
     },
 
-    {
-      "id": "James_P._Sullivan",
-      "name": "James_P. Sullivan10",
-      "rarity": "________",
-      "packageId": "________",
-      "images": { "iron": "James_P._Sullivan10.jpg", "bronze": "James_P._Sullivan20.jpg", "silver": "James_P._Sullivan30", "pearl": "James_P._Sullivan40", "gold": "James_P._Sullivan50", "jade": "James_P._Sullivan60", "sapphire": "James_P._Sullivan70", "ruby": "________", "emerald": "________", "diamond": "________" }
-    },
-
-    {
-      "id": "Johnny_Worthington",
-      "name": "Johnny Worthington",
-      "rarity": "________",
-      "packageId": "________",
-      "images": { "iron": "Johnny_Worthington10.jpg", "bronze": "________", "silver": "________", "pearl": "________", "gold": "________", "jade": "________", "sapphire": "________", "ruby": "________", "emerald": "________", "diamond": "________" }
-    },
-
-    {
-      "id": "Julieta_Madrigal10",
-      "name": "Julieta Madrigal",
-      "rarity": "________",
-      "packageId": "________",
-      "images": { "iron": "Julieta_Madrigal10.jpg", "bronze": "Julieta_Madrigal20.jpg", "silver": "________", "pearl": "________", "gold": "________", "jade": "________", "sapphire": "________", "ruby": "________", "emerald": "________", "diamond": "________" }
-    },
-
-    {
-      "id": "______",
-      "name": "______",
-      "rarity": "________",
-      "packageId": "________",
-      "images": { "iron": "________", "bronze": "________", "silver": "________", "pearl": "________", "gold": "________", "jade": "________", "sapphire": "________", "ruby": "________", "emerald": "________", "diamond": "________" }
-    },
-
-    
-    {
-      "id": "félix_madrigal",
-      "name": "Félix Madrigal",
-      "rarity": "________",
-      "packageId": "________",
-      "images": { "iron": "Félix_Madrigal10", "bronze": "Félix_Madrigal20.jpg", "silver": "Félix_Madrigal30.jpg", "pearl": "________", "gold": "________", "jade": "________", "sapphire": "________", "ruby": "________", "emerald": "________", "diamond": "________" }
-    },
-
-    {
-      "id": "don_carlton",
-      "name": "Don Carlton",
-      "rarity": "________",
-      "packageId": "________",
-      "images": { "iron": "Don_Carlton10.jpg", "bronze": "Don_Carlton20.jpg", "silver": "Don_Carlton30.jpg", "pearl": "Don_Carlton40.jpg", "gold": "Don_Carlton50.jpg", "jade": "________", "sapphire": "________", "ruby": "________", "emerald": "________", "diamond": "________" }
-    },
-
-    {
-      "id": "dolores_madrigal",
-      "name": "Dolores Madrigal",
-      "rarity": "________",
-      "packageId": "________",
-      "images": { "iron": "Dolores_Madrigal10.jpg", "bronze": "Dolores_Madrigal20.jpg", "silver": "________", "pearl": "________", "gold": "________", "jade": "________", "sapphire": "________", "ruby": "________", "emerald": "________", "diamond": "________" }
-    },
-
-    {
-      "id": "dean_hardscrabble",
-      "name": "Dean Hardscrabble",
-      "rarity": "________",
-      "packageId": "________",
-      "images": { "iron": "Dean_Hardscrabble10.jpg", "bronze": "Dean_Hardscrabble20.jpg", "silver": "Dean_Hardscrabble30.jpg", "pearl": "________", "gold": "________", "jade": "________", "sapphire": "________", "ruby": "________", "emerald": "________", "diamond": "________" }
-    },
-
-    {
-      "id": "camilo_madrigal",
-      "name": "Camilo Madrigal",
-      "rarity": "________",
-      "packageId": "________",
-      "images": { "iron": "Camilo_Madrigal10.jpg", "bronze": "Camilo_Madrigal20.jpg", "silver": "Camilo_Madrigal30.jpg", "pearl": "________", "gold": "________", "jade": "________", "sapphire": "________", "ruby": "________", "emerald": "________", "diamond": "________" }
-    },
-
-    {
-      "id": "bruno_madrigal",
-      "name": "Bruno Madrigal",
-      "rarity": "legendary",
-      "packageId": "________",
-      "images": { "iron": "Bruno_Madrigal10.jpg", "bronze": "Bruno_Madrigal20.jpg", "silver": "Bruno_Madrigal30.jpg", "pearl": "Bruno_Madrigal40.jpg", "gold": "Bruno_Madrigal50.jpg", "jade": "Bruno_Madrigal60.jpg", "sapphire": "________", "ruby": "________", "emerald": "________", "diamond": "________" }
-    },
 
     {
       "id": "art",
       "name": "Art",
       "rarity": "rare",
-      "packageId": "________",
+      "packageId": "monsters_inc_university_pack",
       "images": { "iron": "Art10.jpg", "bronze": "Art20.jpg", "silver": "Art30.jpg", "pearl": "Art40.jpg", "gold": "Art50.jpg", "jade": "Art60.jpg", "sapphire": "Art70.jpg", "ruby": "________", "emerald": "________", "diamond": "________" }
     },
+    {
+      "id": "James_P._Sullivan",
+      "name": "James_P. Sullivan10",
+      "rarity": "epic",
+      "packageId": "monsters_inc_university_pack",
+      "images": { "iron": "James_P._Sullivan10.jpg", "bronze": "James_P._Sullivan20.jpg", "silver": "James_P._Sullivan30", "pearl": "James_P._Sullivan40", "gold": "James_P._Sullivan50", "jade": "James_P._Sullivan60", "sapphire": "James_P._Sullivan70", "ruby": "________", "emerald": "________", "diamond": "________" }
+    },
+    {
+      "id": "terri_terryperry",
+      "name": "terri_terryperry",
+      "rarity": "common",
+      "packageId": "monsters_inc_university_pack",
+      "images": { "iron": "Terri_TerryPerry10.jpg", "bronze": "Terri_TerryPerry20.jpg", "silver": "Terri_TerryPerry30.jpg", "pearl": "Terri_TerryPerry40.jpg", "gold": "________", "jade": "________", "sapphire": "________", "ruby": "________", "emerald": "________", "diamond": "________" }
+    },
+    {
+      "id": "squishy",
+      "name": "Squishy",
+      "rarity": "common",
+      "packageId": "monsters_inc_university_pack",
+      "images": { "iron": "Squishy10.jpg", "bronze": "Squishy20.jpg", "silver": "Squishy30.jpg", "pearl": "Squishy40.jpg", "gold": "Squishy50.jpg", "jade": "Squishy60.jpg", "sapphire": "Squishy70.jpg", "ruby": "________", "emerald": "________", "diamond": "________" }
+    },
+    {
+      "id": "slug",
+      "name": "Slug",
+      "rarity": "common",
+      "packageId": "monsters_inc_university_pack",
+      "images": { "iron": "Slug10.jpg", "bronze": "Slug20.jpg", "silver": "____________", "pearl": "____________", "gold": "____________", "jade": "____________", "sapphire": "____________", "ruby": "________", "emerald": "________", "diamond": "________" }
+    },
+    {
+      "id": "randall_boggs",
+      "name": "Randall Boggs",
+      "rarity": "epic",
+      "packageId": "monsters_inc_university_pack",
+      "images": { "iron": "Randall_Boggs10.jpg", "bronze": "Randall_Boggs20.jpg", "silver": "Randall_Boggs30.jpg", "pearl": "Randall_Boggs40.jpg", "gold": "____________", "jade": "____________", "sapphire": "____________", "ruby": "________", "emerald": "________", "diamond": "________" }
+    },
+    {
+      "id": "don_carlton",
+      "name": "Don Carlton",
+      "rarity": "common",
+      "packageId": "monsters_inc_university_pack",
+      "images": { "iron": "Don_Carlton10.jpg", "bronze": "Don_Carlton20.jpg", "silver": "Don_Carlton30.jpg", "pearl": "Don_Carlton40.jpg", "gold": "Don_Carlton50.jpg", "jade": "____________", "sapphire": "____________", "ruby": "________", "emerald": "________", "diamond": "________" }
+    },
+    {
+      "id": "frank_mccay",
+      "name": "Frank McCay",
+      "rarity": "never",
+      "packageId": "monsters_inc_university_pack",
+      "images": { "iron": "Frank_McCay10.jpg", "bronze": "___________", "silver": "___________", "pearl": "___________", "gold": "___________", "jade": "________", "sapphire": "________", "ruby": "________", "emerald": "________", "diamond": "________" }
+    },
+    {
+      "id": "Johnny_Worthington",
+      "name": "Johnny Worthington",
+      "rarity": "rare",
+      "packageId": "monsters_inc_university_pack",
+      "images": { "iron": "Johnny_Worthington10.jpg", "bronze": "________", "silver": "________", "pearl": "________", "gold": "________", "jade": "________", "sapphire": "________", "ruby": "________", "emerald": "________", "diamond": "________" }
+    },
+    {
+      "id": "dean_hardscrabble",
+      "name": "Dean Hardscrabble",
+      "rarity": "legendary",
+      "packageId": "monsters_inc_university_pack",
+      "images": { "iron": "Dean_Hardscrabble10.jpg", "bronze": "Dean_Hardscrabble20.jpg", "silver": "Dean_Hardscrabble30.jpg", "pearl": "________", "gold": "________", "jade": "________", "sapphire": "________", "ruby": "________", "emerald": "________", "diamond": "________" }
+    },
+    
 
     {
       "id": "antonio madrigal",
       "name": "Antonio Madrigal",
       "rarity": "common",
-      "packageId": "________",
+      "packageId": "encanto_pack",
       "images": { "iron": "Antonio_Madrigal10.jpg", "bronze": "Antonio_Madrigal20.jpg", "silver": "Antonio_Madrigal30.jpg", "pearl": "Antonio_Madrigal40.jpg", "gold": "Antonio_Madrigal50.jpg", "jade": "________", "sapphire": "________", "ruby": "________", "emerald": "________", "diamond": "________" }
     },
-
     {
       "id": "agustín_madrigal",
       "name": "Agustín Madrigal",
       "rarity": "common",
-      "packageId": "________",
+      "packageId": "encanto_pack",
       "images": { "iron": "Agustín_Madrigal10.jpg", "bronze": "Agustín_Madrigal20.jpg", "silver": "Agustín_Madrigal30.jpg", "pearl": "Agustín_Madrigal40.jpg", "gold": "________", "jade": "________", "sapphire": "________", "ruby": "________", "emerald": "________", "diamond": "________" }
     },
-
     {
       "id": "abuela_alma_madrigal",
       "name": "Abuela Alma Madrigal",
       "rarity": "legendary",
-      "packageId": "________",
+      "packageId": "encanto_pack",
       "images": { "iron": "Abuela_Alma_Madrigal10.jpg", "bronze": "________", "silver": "________", "pearl": "________", "gold": "________", "jade": "________", "sapphire": "________", "ruby": "________", "emerald": "________", "diamond": "________" }
     },
+    {
+      "id": "félix_madrigal",
+      "name": "Félix Madrigal",
+      "rarity": "common",
+      "packageId": "encanto_pack",
+      "images": { "iron": "Félix_Madrigal10.jpg", "bronze": "Félix_Madrigal20.jpg", "silver": "Félix_Madrigal30.jpg", "pearl": "________", "gold": "________", "jade": "________", "sapphire": "________", "ruby": "________", "emerald": "________", "diamond": "________" }
+    },
+    {
+      "id": "pepa_madrigal",
+      "name": "Pepa Madrigal",
+      "rarity": "rare",
+      "packageId": "encanto_pack",
+      "images": { "iron": "Pepa_Madrigal10.jpg", "bronze": "Pepa_Madrigal20.jpg", "silver": "Pepa_Madrigal30.jpg", "pearl": "Pepa_Madrigal40.jpg", "gold": "________", "jade": "________", "sapphire": "________", "ruby": "________", "emerald": "________", "diamond": "________" }
+    },
+    {
+      "id": "isabela_madrigal",
+      "name": "Isabela_Madrigal",
+      "rarity": "common",
+      "packageId": "encanto_pack",
+      "images": { "iron": "Isabela_Madrigal10.jpg", "bronze": "Isabela_Madrigal20.jpg", "silver": "Isabela_Madrigal30.jpg", "pearl": "Isabela_Madrigal40.jpg", "gold": "________", "jade": "________", "sapphire": "________", "ruby": "________", "emerald": "________", "diamond": "________" }
+    },
+        {
+      "id": "camilo_madrigal",
+      "name": "Camilo Madrigal",
+      "rarity": "rare",
+      "packageId": "encanto_pack",
+      "images": { "iron": "Camilo_Madrigal10.jpg", "bronze": "Camilo_Madrigal20.jpg", "silver": "Camilo_Madrigal30.jpg", "pearl": "________", "gold": "________", "jade": "________", "sapphire": "________", "ruby": "________", "emerald": "________", "diamond": "________" }
+    },
+    {
+      "id": "bruno_madrigal",
+      "name": "Bruno Madrigal",
+      "rarity": "epic",
+      "packageId": "encanto_pack",
+      "images": { "iron": "Bruno_Madrigal10.jpg", "bronze": "Bruno_Madrigal20.jpg", "silver": "Bruno_Madrigal30.jpg", "pearl": "Bruno_Madrigal40.jpg", "gold": "Bruno_Madrigal50.jpg", "jade": "Bruno_Madrigal60.jpg", "sapphire": "________", "ruby": "________", "emerald": "________", "diamond": "________" }
+    },
+    {
+      "id": "dolores_madrigal",
+      "name": "Dolores Madrigal",
+      "rarity": "epic",
+      "packageId": "encanto_pack",
+      "images": { "iron": "Dolores_Madrigal10.jpg", "bronze": "Dolores_Madrigal20.jpg", "silver": "________", "pearl": "________", "gold": "________", "jade": "________", "sapphire": "________", "ruby": "________", "emerald": "________", "diamond": "________" }
+    },
+    {
+      "id": "julieta_madrigal",
+      "name": "Julieta Madrigal",
+      "rarity": "common",
+      "packageId": "encanto_pack",
+      "images": { "iron": "Julieta_Madrigal10.jpg", "bronze": "Julieta_Madrigal20.jpg", "silver": "________", "pearl": "________", "gold": "________", "jade": "________", "sapphire": "________", "ruby": "________", "emerald": "________", "diamond": "________" }
+    },
+
+
 
     {
       "id": "pumbaa",
@@ -767,42 +793,42 @@
       "name": "Michelangelo",
       "rarity": "rare",
       "packageId": "ninja_turtles_pack",
-      "images": { "iron": "________", "bronze": "________", "silver": "________", "pearl": "________", "gold": "________", "jade": "________", "sapphire": "________", "ruby": "________", "emerald": "________", "diamond": "________" }
+      "images": { "iron": "michelangelo 10.jpg", "bronze": "________", "silver": "________", "pearl": "________", "gold": "________", "jade": "________", "sapphire": "________", "ruby": "________", "emerald": "________", "diamond": "________" }
     },
     {
       "id": "donatello",
       "name": "Donatello",
       "rarity": "rare",
       "packageId": "ninja_turtles_pack",
-      "images": { "iron": "________", "bronze": "________", "silver": "________", "pearl": "________", "gold": "________", "jade": "________", "sapphire": "________", "ruby": "________", "emerald": "________", "diamond": "________" }
+      "images": { "iron": "donatello10.jpg", "bronze": "________", "silver": "________", "pearl": "________", "gold": "________", "jade": "________", "sapphire": "________", "ruby": "________", "emerald": "________", "diamond": "________" }
     },
     {
       "id": "leonardo",
       "name": "Leonardo",
       "rarity": "epic",
       "packageId": "ninja_turtles_pack",
-      "images": { "iron": "________", "bronze": "________", "silver": "________", "pearl": "________", "gold": "________", "jade": "________", "sapphire": "________", "ruby": "________", "emerald": "________", "diamond": "________" }
+      "images": { "iron": "leonardo10.jpg", "bronze": "________", "silver": "________", "pearl": "________", "gold": "________", "jade": "________", "sapphire": "________", "ruby": "________", "emerald": "________", "diamond": "________" }
     },
     {
       "id": "raphael",
       "name": "Raphael",
       "rarity": "epic",
       "packageId": "ninja_turtles_pack",
-      "images": { "iron": "________", "bronze": "________", "silver": "________", "pearl": "________", "gold": "________", "jade": "________", "sapphire": "________", "ruby": "________", "emerald": "________", "diamond": "________" }
+      "images": { "iron": "raphael10.jpg", "bronze": "________", "silver": "________", "pearl": "________", "gold": "________", "jade": "________", "sapphire": "________", "ruby": "________", "emerald": "________", "diamond": "________" }
     },
     {
       "id": "master_splinter",
       "name": "Master_splinter",
       "rarity": "legendary",
       "packageId": "ninja_turtles_pack",
-      "images": { "iron": "________", "bronze": "________", "silver": "________", "pearl": "________", "gold": "________", "jade": "________", "sapphire": "________", "ruby": "________", "emerald": "________", "diamond": "________" }
+      "images": { "iron": "master_splinter10.jpg", "bronze": "________", "silver": "________", "pearl": "________", "gold": "________", "jade": "________", "sapphire": "________", "ruby": "________", "emerald": "________", "diamond": "________" }
     },
     {
       "id": "shredder",
       "name": "Shredder",
       "rarity": "never",
       "packageId": "ninja_turtles_pack",
-      "images": { "iron": "________", "bronze": "________", "silver": "________", "pearl": "________", "gold": "________", "jade": "________", "sapphire": "________", "ruby": "________", "emerald": "________", "diamond": "________" }
+      "images": { "iron": "shredder10.jpg", "bronze": "________", "silver": "________", "pearl": "________", "gold": "________", "jade": "________", "sapphire": "________", "ruby": "________", "emerald": "________", "diamond": "________" }
     },
     {
       "id": "gene",
@@ -1799,6 +1825,13 @@
       "images": { "iron": "splitToken.jpg", "bronze": "splitToken.jpg", "silver": "splitToken.jpg", "pearl": "splitToken.jpg", "gold": "splitToken.jpg", "jade": "splitToken.jpg", "sapphire": "splitToken.jpg", "ruby": "splitToken.jpg", "emerald": "splitToken.jpg", "diamond": "splitToken.jpg" }
     },
     {
+      "id": "best_of_7",
+      "name": "Best of 7",
+      "rarity": "never",
+      "packageId": "tokens_pack",
+      "images": { "iron": "best_of_7_token.jpg", "bronze": "best_of_7_token.jpg", "silver": "best_of_7_token.jpg", "pearl": "best_of_7_token.jpg", "gold": "best_of_7_token.jpg", "jade": "best_of_7_token.jpg", "sapphire": "best_of_7_token.jpg", "ruby": "best_of_7_token.jpg", "emerald": "best_of_7_token.jpg", "diamond": "best_of_7_token.jpg" }
+    },
+    {
       "id": "bmo",
       "name": "BMO",
       "rarity": "rare",
@@ -1915,18 +1948,6 @@
         { "characterId": "four_arms", "degree": "bronze", "count": 1 },
         { "characterId": "chameleon", "degree": "bronze", "count": 1 },
         { "characterId": "common_token", "degree": "bronze", "count": 1 }
-      ],
-      "sportEventScore": 0
-    },
-    {
-      "id": "member_yassa",
-      "name": "Yassa",
-      "teamId": "team3",
-      "role": "normal",
-      "collection": [
-        { "characterId": "silver_bear", "degree": "iron", "count": 1, "state": "profile" },
-        { "characterId": "chameleon", "degree": "iron", "count": 1 },
-        { "characterId": "sven", "degree": "iron", "count": 1 }
       ],
       "sportEventScore": 0
     },
@@ -2411,22 +2432,6 @@
       "role": "normal",
       "collection": [],
       "sportEventScore": 0
-    },
-    {
-      "id": "member_sama_usama",
-      "name": "Sama Usama",
-      "teamId": "team3",
-      "role": "normal",
-      "collection": [],
-      "sportEventScore": 0
-    },
-    {
-      "id": "member_antony",
-      "name": "Antony",
-      "teamId": "team3",
-      "role": "normal",
-      "collection": [],
-      "sportEventScore": 0
     }
   ],
   "projects": [
@@ -2436,8 +2441,8 @@
       "name": "Bible1",
       "description": "Daily Bible Time",
       "minimumWork": "Read 1 passage",
-      "baseSalary": 1,
-      "currency": "wabi",
+      "baseSalary": 2,
+      "currency": "spice",
       "unit": "days",
       "startDate": "16-02-2026",
       "end_date": null,
@@ -2446,34 +2451,7 @@
       "maxMembers": 14,
       "rules": ["Send daily passages you read from the bible", "(Optionaly) Share one reflection or verse that stood out", "Miss 10 days in a cycle and you are out"],
       "bonusSystem": [
-        { "work": "2 days", "salary": 1 },
-        { "work": "4 days", "salary": 3 },
-        { "work": "6 days", "salary": 5 },
-        { "work": "8 days", "salary": 7 },
-        { "work": "10 days", "salary": 9 }
-      ],
-      "difficulty": "Easy"
-    },
-    {
-      "id": "proj-bible1.2",
-      "teamId": "team1",
-      "name": "Bible2",
-      "description": "Daily Bible Time",
-      "minimumWork": "Read 1 passage",
-      "baseSalary": 1,
-      "currency": "wabi",
-      "unit": "days",
-      "startDate": "16-02-2026",
-      "active": true,
-      "projectManagerId": "member_karen",
-      "maxMembers": 14,
-      "rules": ["Send daily passages you read from the bible", "(Optionaly) Share one reflection or verse that stood out", "Miss 10 days in a cycle and you are out"],
-      "bonusSystem": [
-        { "work": "2 days", "salary": 1 },
-        { "work": "4 days", "salary": 3 },
-        { "work": "6 days", "salary": 5 },
-        { "work": "8 days", "salary": 7 },
-        { "work": "10 days", "salary": 9 }
+        { "work": "Hidden", "salary": 0 }
       ],
       "difficulty": "Easy"
     },
@@ -2483,8 +2461,8 @@
       "name": "Bible",
       "description": "Daily Bible Time",
       "minimumWork": "Read 1 passage",
-      "baseSalary": 1,
-      "currency": "wabi",
+      "baseSalary": 2,
+      "currency": "spice",
       "unit": "days",
       "startDate": "16-02-2026",
       "active": true,
@@ -2492,11 +2470,7 @@
       "maxMembers": 14,
       "rules": ["Send daily passages you read from the bible", "(Optionaly) Share one reflection or verse that stood out", "Miss 10 days in a cycle and you are out"],
       "bonusSystem": [
-        { "work": "2 days", "salary": 1 },
-        { "work": "4 days", "salary": 3 },
-        { "work": "6 days", "salary": 5 },
-        { "work": "8 days", "salary": 7 },
-        { "work": "10 days", "salary": 9 }
+        { "work": "Hidden", "salary": 0 }
       ],
       "difficulty": "Easy"
     },
@@ -2515,7 +2489,7 @@
       "maxMembers": 14,
       "rules": ["Have a habit tracker app", "Pick 8 habtis that you consider challengeing, make sure they are quantifiable", "Pick only 2 habits that can be done more than once per day up to 3 times", "Send 1 screen shot of your habit tracker once per cycle", "Miss 10 days in a cycle and you are out", "You can only one negative habit (Not doing something)", "If you didn't send a screenshot you will be capped at 40 habits"],
       "bonusSystem": [
-        { "work": "Max 80 habits, 1 screenshot", "salary": 11 }
+        { "work": "Hidden", "salary": 0 }
       ],
       "difficulty": "Easy"
     },
@@ -2525,8 +2499,8 @@
       "name": "Hidden in My Heart",
       "description": "Bible verses memorization",
       "minimumWork": "5 Verses",
-      "baseSalary": 3,
-      "currency": "wabi",
+      "baseSalary": 6,
+      "currency": "spice",
       "unit": "verses",
       "startDate": "10-03-2026",
       "active": true,
@@ -2534,10 +2508,7 @@
       "maxMembers": 14,
       "rules": ["Choose one continuous passage from the Bible to memorize.", "Send the starting verse of your chosen passage in the group before beginning.", "Memorize the passage and recite it to another member of the project for verification.", "Memorize at least 5 verses during each 10-day cycle."],
       "bonusSystem": [
-        { "work": "10 verses", "salary": 3 },
-        { "work": "15 verses", "salary": 6 },
-        { "work": "20 verses", "salary": 10 },
-        { "work": "30 verses", "salary": 22 }
+        { "work": "Hidden", "salary": 0 }
       ],
       "difficulty": "Hard"
     },
@@ -2580,8 +2551,7 @@
       "currency": "spice",
       "unit": "minutes",
       "startDate": "08-11-2026",
-      "end_date": "01-01-2111",
-      "active": false,
+      "active": true,
       "projectManagerId": "member_jonathan_joseph",
       "maxMembers": 7,
       "rules": ["Use a timer app to track study sessions.", "Any focused study time is counted", "Minimum 24 hours per 10-day cycle."],
@@ -2674,29 +2644,6 @@
       "difficulty": "Easy"
     },
     {
-      "id": "proj-bible3",
-      "teamId": "team3",
-      "name": "Bible",
-      "description": "Daily Bible Time",
-      "minimumWork": "Read 1 passage",
-      "baseSalary": 1,
-      "currency": "wabi",
-      "unit": "days",
-      "startDate": "15-05-2026",
-      "active": true,
-      "projectManagerId": "member_antony",
-      "maxMembers": 14,
-      "rules": ["Send daily passages you read from the bible", "(Optionaly) Share one reflection or verse that stood out", "Miss 10 days in a cycle and you are out"],
-      "bonusSystem": [
-        { "work": "2 days", "salary": 1 },
-        { "work": "4 days", "salary": 3 },
-        { "work": "6 days", "salary": 5 },
-        { "work": "8 days", "salary": 7 },
-        { "work": "10 days", "salary": 9 }
-      ],
-      "difficulty": "Easy"
-    },
-    {
       "id": "proj-chess",
       "teamId": "team1",
       "name": "Chess",
@@ -2760,8 +2707,7 @@
   ],
   "teams": [
     { "id": "team1", "name": "Team 1" },
-    { "id": "team2", "name": "Team 2" },
-    { "id": "team3", "name": "Team 3" }
+    { "id": "team2", "name": "Team 2" }
   ],
   "trainings": [
     { "name": "Language Course", "description": "Learn any language through structured lessons. Study a short lesson, complete practice exercises, and finish with a brief exam to reinforce what you’ve learned.", "spice_price": 3, "wabi_price": 9, "pdf_link": "https://drive.google.com/drive/folders/174RWV_x7_t-2UNx9Tcbf4OniDzPJFxOI?usp=sharing", "providedBy": "Website Provider" },
@@ -2776,11 +2722,16 @@
     { "spice": 35, "egp": 30, "highlight": false }
   ],
   "tss": [
-    { "id": "tss-1.1", "teamId": "team1", "name": "El Barak Meal 1/4", "image": "ElBaraka.jpg", "wabiCost": 216, "description": "Good food" },
-    { "id": "tss-1.1", "teamId": "team1", "name": "El Barak Meal 1/2", "image": "ElBaraka.jpg", "wabiCost": 306, "description": "Good food" },
-    { "id": "tss-2.1", "teamId": "team1", "name": "El Wahsh Meal Single", "image": "ElWahsh.jpg", "wabiCost": 240, "description": "Good food" },
-    { "id": "tss-2.2", "teamId": "team1", "name": "El Wahsh Meal Double", "image": "ElWahsh.jpg", "wabiCost": 300, "description": "Good food" },
-    { "id": "tss-3", "teamId": "team1", "name": "Padel!", "image": "Padel.jpg", "wabiCost": 96, "description": "Good sport" }
+    { "id": "tss-1", "teamId": "team1", "name": "El Barak Meal", "image": "ElBaraka.jpg", "wabiCost": 350, "description": "Good food" },
+    { "id": "tss-2", "teamId": "team1", "name": "El Wahsh Meal", "image": "ElWahsh.jpg", "wabiCost": 350, "description": "Good food" },
+    { "id": "tss-3", "teamId": "team1", "name": "Tennis ", "image": "Tennis.jpg", "wabiCost": 100, "description": "Good food"},
+    { "id": "tss-4", "teamId": "team1", "name": "3etra", "image": "3etra", "wabiCost": 350, "description": "Good food"},
+    { "id": "tss-5", "teamId": "team1", "name": "Padel", "image": "Padel.jpg", "wabiCost": 100, "description": "Good sport" },
+    { "id": "tss-6", "teamId": "team1", "name": "Bowling", "image": "Bowling.jpg", "wabiCost": 200, "description": "Good sport" },
+    { "id": "tss-7", "teamId": "team1", "name": "Paintball War", "image": "Paintball.jpg", "wabiCost": 450, "description": "Good sport"},
+    { "id": "tss-8", "teamId": "team1", "name": "Go-Kart Racing", "image": "GoKart.jpg", "wabiCost": 500, "description": "Good sport"},
+    { "id": "tss-9", "teamId": "team1", "name": "Book", "image": "Books.jpg", "wabiCost": 250, "description": "Choose a new book"}
+
   ],
   "sportEvents": [
     {
@@ -2842,17 +2793,36 @@
       "name": "Tokens Pack",
       "banner": "________",
       "score": 0,
-      "cost": { "wabi": 4, "spice": 2 },
+      "cost": { "wabi": 100, "spice": 100 },
       "outcomes": [
         { "characterId": "common_token", "chance": "49.9%" },
-        { "characterId": "rare_token", "chance": "30%" },
+        { "characterId": "rare_token", "chance": "29.9%" },
         { "characterId": "epic_token", "chance": "15%" },
         { "characterId": "legendary_token", "chance": "4.9%" },
         { "characterId": "never_token", "chance": "0.1%" },
-        { "characterId": "split_token", "chance": "0.1%" }
+        { "characterId": "split_token", "chance": "0.1%" },
+        { "characterId": "best_of_7", "chance": "0.1%" }
       ]
     },
-
+    {
+      "packageId": "monsters_inc_university_pack",
+      "name": "Monsters Inc University",
+      "banner": "monsters_university_banner.jpg",
+      "score": 7,
+      "cost": { "wabi": 14, "spice": 7 },
+      "outcomes": [
+        { "characterId": "terri_terryperry", "chance": "12.5%" },
+        { "characterId": "squishy", "chance": "12.5%" },
+        { "characterId": "slug", "chance": "12.5%" },
+        { "characterId": "don_carlton", "chance": "12.5%" },
+        { "characterId": "art", "chance": "15%" },
+        { "characterId": "Johnny_Worthington", "chance": "15%" },
+        { "characterId": "James_P._Sullivan", "chance": "7.5%" },
+        { "characterId": "randall_boggs", "chance": "7.5%" },
+        { "characterId": "dean_hardscrabble", "chance": "4.9%" },
+        { "characterId": "frank_mccay", "chance": "0.1%" }
+      ]
+    },
     {
       "packageId": "atlantis_pack",
       "name": "Atlantis",
@@ -2941,6 +2911,20 @@
         { "characterId": "snotlout", "chance": "15%" },
         { "characterId": "astrid", "chance": "4.9%" },
         { "characterId": "hiccup", "chance": "0.1%" }
+      ]
+    },
+    {
+      "packageId": "httyd_2_pack",
+      "name": "HTTYD 2",
+      "banner": "httyd_2_banner.jpg",
+      "score": 15,
+      "cost": { "wabi": 100, "spice": 100 },
+      "outcomes": [
+        { "characterId": "eret", "chance": "50%" },
+        { "characterId": "astrid_hofferson", "chance": "30%" },
+        { "characterId": "valka", "chance": "15%" },
+        { "characterId": "stoick_the_vast", "chance": "4.9%" },
+        { "characterId": "alpha_toothless", "chance": "0.1%" }
       ]
     },
     {
@@ -3359,164 +3343,23 @@
       ]
     },
     {
-      "packageId": "cars_2_pack",
-      "name": "NA",
-      "banner": "na.jpg",
-      "score": 5,
-      "cost": { "wabi": 10, "spice": 5 },
-      "outcomes": []
-    },
-    {
-      "packageId": "pooh_pack",
-      "name": "NA",
-      "banner": "na.jpg",
+      "packageId": "encanto_pack",
+      "name": "Encanto",
+      "banner": "Encanto_banner.jpg",
       "score": 7,
       "cost": { "wabi": 14, "spice": 7 },
-      "outcomes": []
-    },
-    {
-      "packageId": "penguins_of_madagascar_pack",
-      "name": "NA",
-      "banner": "na.jpg",
-      "score": 7,
-      "cost": { "wabi": 14, "spice": 7 },
-      "outcomes": []
-    },
-    {
-      "packageId": "up_pack",
-      "name": "NA",
-      "banner": "na.jpg",
-      "score": 7,
-      "cost": { "wabi": 14, "spice": 7 },
-      "outcomes": []
-    },
-    {
-      "packageId": "monsters_inc_university_pack",
-      "name": "NA",
-      "banner": "na.jpg",
-      "score": 7,
-      "cost": { "wabi": 14, "spice": 7 },
-      "outcomes": []
-    },
-    {
-      "packageId": "the_incredibles_pack",
-      "name": "NA",
-      "banner": "na.jpg",
-      "score": 9,
-      "cost": { "wabi": 18, "spice": 9 },
-      "outcomes": []
-    },
-    {
-      "packageId": "toy_story_pack",
-      "name": "NA",
-      "banner": "na.jpg",
-      "score": 10,
-      "cost": { "wabi": 20, "spice": 10 },
-      "outcomes": []
-    },
-    {
-      "packageId": "despicable_me_pack",
-      "name": "NA",
-      "banner": "na.jpg",
-      "score": 8,
-      "cost": { "wabi": 16, "spice": 8 },
-      "outcomes": []
-    },
-    {
-      "packageId": "inside_out_pack",
-      "name": "NA",
-      "banner": "na.jpg",
-      "score": 9,
-      "cost": { "wabi": 18, "spice": 9 },
-      "outcomes": []
-    },
-    {
-      "packageId": "kuzco_pack",
-      "name": "NA",
-      "banner": "na.jpg",
-      "score": 7,
-      "cost": { "wabi": 14, "spice": 7 },
-      "outcomes": []
-    },
-    {
-      "packageId": "zootopia_pack",
-      "name": "NA",
-      "banner": "na.jpg",
-      "score": 9,
-      "cost": { "wabi": 18, "spice": 9 },
-      "outcomes": []
-    },
-    {
-      "packageId": "ice_age_pack",
-      "name": "NA",
-      "banner": "na.jpg",
-      "score": 8,
-      "cost": { "wabi": 16, "spice": 8 },
-      "outcomes": []
-    },
-    {
-      "packageId": "angry_birds_pack",
-      "name": "NA",
-      "banner": "na.jpg",
-      "score": 5,
-      "cost": { "wabi": 10, "spice": 5 },
-      "outcomes": []
-    },
-    {
-      "packageId": "a_bug's_life_pack",
-      "name": "NA",
-      "banner": "na.jpg",
-      "score": 7,
-      "cost": { "wabi": 14, "spice": 7 },
-      "outcomes": []
-    },
-    {
-      "packageId": "phineas_and_ferb_pack",
-      "name": "NA",
-      "banner": "na.jpg",
-      "score": 8,
-      "cost": { "wabi": 16, "spice": 8 },
-      "outcomes": []
-    },
-    {
-      "packageId": "tom_and_jerry_pack",
-      "name": "NA",
-      "banner": "na.jpg",
-      "score": 10,
-      "cost": { "wabi": 20, "spice": 10 },
-      "outcomes": []
-    },
-    {
-      "packageId": "bugs_bunny_pack",
-      "name": "NA",
-      "banner": "na.jpg",
-      "score": 10,
-      "cost": { "wabi": 20, "spice": 10 },
-      "outcomes": []
-    },
-    {
-      "packageId": "the_fairly_oddparents_pack",
-      "name": "NA",
-      "banner": "na.jpg",
-      "score": 8,
-      "cost": { "wabi": 16, "spice": 8 },
-      "outcomes": []
-    },
-    {
-      "packageId": "onward_pack",
-      "name": "NA",
-      "banner": "na.jpg",
-      "score": 6,
-      "cost": { "wabi": 12, "spice": 6 },
-      "outcomes": []
-    },
-    {
-      "packageId": "coco_pack",
-      "name": "NA",
-      "banner": "na.jpg",
-      "score": 10,
-      "cost": { "wabi": 10, "spice": 5 },
-      "outcomes": []
+      "outcomes": [
+        { "characterId": "antonio madrigal", "chance": "10%" },
+        { "characterId": "agustín_madrigal", "chance": "10%" },
+        { "characterId": "félix_madrigal", "chance": "10%" },
+        { "characterId": "isabela_madrigal", "chance": "10%" },
+        { "characterId": "julieta_madrigal", "chance": "10%" },
+        { "characterId": "pepa_madrigal", "chance": "15%" },
+        { "characterId": "camilo_madrigal", "chance": "15%" },
+        { "characterId": "bruno_madrigal", "chance": "7.5%" },
+        { "characterId": "dolores_madrigal", "chance": "7.5%" },
+        { "characterId": "abuela_alma_madrigal", "chance": "5%" }
+      ]
     },
     {
       "packageId": "the_tuner_gang_pack",
@@ -3532,33 +3375,9 @@
       ]
     },
     {
-      "packageId": "wall_e_pack",
-      "name": "_________",
-      "banner": "____________",
-      "score": 10,
-      "cost": { "wabi": 20, "spice": 10 },
-      "outcomes": []
-    },
-    {
-      "packageId": "moana_pack",
-      "name": "_________",
-      "banner": "____________",
-      "score": 9,
-      "cost": { "wabi": 18, "spice": 9 },
-      "outcomes": []
-    },
-    {
-      "packageId": "big_hero_six_pack",
-      "name": "_________",
-      "banner": "____________",
-      "score": 8,
-      "cost": { "wabi": 16, "spice": 8 },
-      "outcomes": []
-    },
-    {
       "packageId": "ninja_turtles_pack",
       "name": "Ninja Turtles",
-      "banner": "____________",
+      "banner": "ninja_turtles_banner.jpg",
       "score": 10,
       "cost": { "wabi": 20, "spice": 10 },
       "outcomes": [
@@ -3571,208 +3390,229 @@
       ]
     }
   ],
-  "crafting_sets": [
-    {
-      "id": "set_1",
-      "start_date": "15-05-2026",
-      "end_date": "01-06-2026",
-      "crafts": [
-        {
-          "id": "craft_1",
-          "recipe": {
-            "inputs": [
-              { "card_id": "clarence", "degree": "silver" },
-              { "card_id": "mel", "degree": "silver" }
-            ],
-            "output": { "card_id": "sumo", "degree": "jade" }
-          }
-        },
-        {
-          "id": "craft_2",
-          "recipe": {
-            "inputs": [
-              { "card_id": "gene", "degree": "bronze" },
-              { "card_id": "common_token", "degree": "pearl" }
-            ],
-            "output": { "card_id": "gene", "degree": "silver" }
-          }
-        },
-        {
-          "id": "craft_3",
-          "recipe": {
-            "inputs": [
-              { "card_id": "emile", "degree": "iron" },
-              { "card_id": "rare_token", "degree": "silver" }
-            ],
-            "output": { "card_id": "emile", "degree": "bronze" }
-          }
-        }
-      ]
-    },
-    {
-      "id": "set_2",
-      "start_date": "01-06-2026",
-      "end_date": "15-06-2026",
-      "crafts": [
-        {
-          "id": "craft_1",
-          "recipe": {
-            "inputs": [
-              { "card_id": "peppermint_butler", "degree": "bronze" },
-              { "card_id": "flame_princess", "degree": "silver" }
-            ],
-            "output": { "card_id": "huntress_wizard", "degree": "gold" }
-          }
-        },
-        {
-          "id": "craft_2",
-          "recipe": {
-            "inputs": [
-              { "card_id": "flapjack", "degree": "silver" },
-              { "card_id": "common_token", "degree": "gold" }
-            ],
-            "output": { "card_id": "flapjack", "degree": "pearl" }
-          }
-        },
-        {
-          "id": "craft_3",
-          "recipe": {
-            "inputs": [
-              { "card_id": "cyborg", "degree": "bronze" },
-              { "card_id": "rare_token", "degree": "pearl" }
-            ],
-            "output": { "card_id": "cyborg", "degree": "silver" }
-          }
-        }
-      ]
-    }
-  ],
+  "crafting_sets": [],
   "pack_sales": [
     {
-      "id": "sale_1",
-      "start_date": "01-03-2026",
-      "end_date": "15-03-2026",
-      "packs": ["gumball_pack", "kungfu_pack", "ben10_pack"]
-    },
-    {
       "id": "sale_2",
-      "start_date": "15-03-2026",
-      "end_date": "01-04-2026",
-      "packs": ["adventure_time_pack", "cars_pack", "spongebob_pack"]
+      "start_date": "01-01-2027",
+      "end_date": "10-01-2027",
+      "packs": ["atlantis_pack", "courage_pack", "ninja_turtles_pack"]
     },
     {
       "id": "sale_3",
-      "start_date": "01-04-2026",
-      "end_date": "15-04-2026",
-      "packs": ["httyd_pack", "nemo_pack", "luca_pack"]
+      "start_date": "11-01-2027",
+      "end_date": "20-01-2027",
+      "packs": ["gumball_pack", "frozen_pack", "chowder_pack"]
     },
     {
       "id": "sale_4",
-      "start_date": "15-04-2026",
-      "end_date": "01-05-2026",
-      "packs": ["angelo_rules_pack", "in_the_night_garden_pack", "veggie_tails_pack"]
+      "start_date": "21-01-2027",
+      "end_date": "30-01-2027",
+      "packs": ["kungfu_pack", "ratatouille_pack", "uncle_grandpa_pack"]
     },
     {
       "id": "sale_5",
-      "start_date": "01-05-2026",
-      "end_date": "15-05-2026",
-      "packs": ["kungfu_evil_pack", "frozen_pack", "regular_show_pack"]
+      "start_date": "31-01-2027",
+      "end_date": "09-02-2027",
+      "packs": ["ben10_pack", "httyd_2_pack", "the_tuner_gang_pack"]
     },
     {
       "id": "sale_6",
-      "start_date": "15-05-2026",
-      "end_date": "01-06-2026",
-      "packs": ["wreck_it_ralph_pack", "ratatouille_pack", "clarence_pack"]
+      "start_date": "10-02-2027",
+      "end_date": "19-02-2027",
+      "packs": ["spongebob_pack", "veggie_tails_pack", "steven_universe_pack"]
     },
     {
       "id": "sale_7",
-      "start_date": "01-06-2026",
-      "end_date": "15-06-2026",
-      "packs": ["adventure_time_2_pack", "teen_titans_go_pack", "flapjack_pack"]
+      "start_date": "20-02-2027",
+      "end_date": "01-03-2027",
+      "packs": ["adventure_time_pack", "cars_pack", "flapjack_pack"]
     },
     {
       "id": "sale_8",
-      "start_date": "15-06-2026",
-      "end_date": "01-07-2026",
-      "packs": ["over_the_garden_wall_pack", "chowder_pack", "courage_pack"]
+      "start_date": "02-03-2027",
+      "end_date": "11-03-2027",
+      "packs": ["httyd_pack", "nemo_pack", "lion_king_pack"]
     },
     {
       "id": "sale_9",
-      "start_date": "01-07-2026",
-      "end_date": "15-07-2026",
-      "packs": ["steven_universe_pack", "uncle_grandpa_pack", "ed_edd_eddy_pack"]
+      "start_date": "12-03-2027",
+      "end_date": "21-03-2027",
+      "packs": ["wbb_pack", "regular_show_pack", "monsters_inc_pack"]
     },
     {
       "id": "sale_10",
-      "start_date": "15-07-2026",
-      "end_date": "01-10-2026",
-      "packs": ["lion_king_pack", "monsters_inc_pack", "httyd_dragons_pack"]
-    },
-    {
-      "id": "sale_10.5",
-      "start_date": "01-08-2028",
-      "end_date": "15-08-2028",
-      "packs": ["cars_2_pack", "pooh_pack"]
-    },
-    {
-      "id": "sale_10",
-      "start_date": "15-08-2028",
-      "end_date": "01-09-2028",
-      "packs": ["monsters_inc_university_pack", "penguins_of_madagascar_pack"]
+      "start_date": "22-03-2027",
+      "end_date": "31-03-2027",
+      "packs": ["luca_pack", "wreck_it_ralph_pack", "encanto_pack"]
     },
     {
       "id": "sale_11",
-      "start_date": "01-09-2028",
-      "end_date": "15-09-2028",
-      "packs": ["monsters_inc_university_pack", "up_pack"]
+      "start_date": "01-04-2027",
+      "end_date": "10-04-2027",
+      "packs": ["angelo_rules_pack", "clarence_pack", "httyd_dragons_pack"]
     },
     {
       "id": "sale_12",
-      "start_date": "15-09-2028",
-      "end_date": "01-10-2028",
-      "packs": ["monsters_inc_university_pack", "the_incredibles_pack"]
+      "start_date": "11-04-2027",
+      "end_date": "20-04-2027",
+      "packs": ["in_the_night_garden_pack", "adventure_time_2_pack", "ed_edd_eddy_pack"]
     },
     {
       "id": "sale_13",
-      "start_date": "01-10-2026",
-      "end_date": "15-10-2026",
-      "packs": ["toy_story_pack", "despicable_me_pack"]
+      "start_date": "21-04-2027",
+      "end_date": "30-04-2027",
+      "packs": ["kungfu_evil_pack", "teen_titans_go_pack", "over_the_garden_wall_pack"]
     },
     {
       "id": "sale_14",
-      "start_date": "15-10-2026",
-      "end_date": "01-11-2026",
-      "packs": ["inside_out_pack", "kuzco_pack"]
+      "start_date": "01-05-2027",
+      "end_date": "10-05-2027",
+      "packs": ["tokens_pack", "monsters_inc_university_pack", "atlantis_pack"]
     },
     {
       "id": "sale_15",
-      "start_date": "01-11-2026",
-      "end_date": "15-11-2026",
-      "packs": ["zootopia_pack", "ice_age_pack"]
+      "start_date": "11-05-2027",
+      "end_date": "20-05-2027",
+      "packs": ["spongebob_pack", "luca_pack", "chowder_pack"]
     },
     {
       "id": "sale_16",
-      "start_date": "15-11-2026",
-      "end_date": "01-12-2026",
-      "packs": ["angry_birds_pack", "a_bug's_life_pack", "the_tuner_gang_pack"]
+      "start_date": "21-05-2027",
+      "end_date": "30-05-2027",
+      "packs": ["cars_pack", "frozen_pack", "lion_king_pack"]
     },
     {
       "id": "sale_17",
-      "start_date": "01-12-2026",
-      "end_date": "15-12-2026",
-      "packs": ["phineas_and_ferb_pack", "tom_and_jerry_pack", "bugs_bunny_pack"]
+      "start_date": "31-05-2027",
+      "end_date": "09-06-2027",
+      "packs": ["gumball_pack", "httyd_dragons_pack", "ninja_turtles_pack"]
     },
     {
       "id": "sale_18",
-      "start_date": "15-12-2026",
-      "end_date": "01-01-2026",
-      "packs": ["the_fairly_oddparents_pack", "onward_pack", "coco_pack"]
+      "start_date": "10-06-2027",
+      "end_date": "19-06-2027",
+      "packs": ["ben10_pack", "ratatouille_pack", "the_tuner_gang_pack"]
     },
     {
       "id": "sale_19",
-      "start_date": "01-01-2026",
-      "end_date": "15-01-2026",
-      "packs": ["wall_e_pack", "moana_pack", "big_hero_six_pack"]
+      "start_date": "20-06-2027",
+      "end_date": "29-06-2027",
+      "packs": ["kungfu_pack", "wbb_pack", "steven_universe_pack"]
+    },
+    {
+      "id": "sale_20",
+      "start_date": "30-06-2027",
+      "end_date": "09-07-2027",
+      "packs": ["adventure_time_pack", "veggie_tails_pack", "flapjack_pack"]
+    },
+    {
+      "id": "sale_21",
+      "start_date": "10-07-2027",
+      "end_date": "19-07-2027",
+      "packs": ["httyd_pack", "regular_show_pack", "courage_pack"]
+    },
+    {
+      "id": "sale_22",
+      "start_date": "20-07-2027",
+      "end_date": "29-07-2027",
+      "packs": ["httyd_2_pack", "wreck_it_ralph_pack", "uncle_grandpa_pack"]
+    },
+    {
+      "id": "sale_23",
+      "start_date": "30-07-2027",
+      "end_date": "08-08-2027",
+      "packs": ["nemo_pack", "clarence_pack", "monsters_inc_pack"]
+    },
+    {
+      "id": "sale_24",
+      "start_date": "09-08-2027",
+      "end_date": "18-08-2027",
+      "packs": ["angelo_rules_pack", "adventure_time_2_pack", "encanto_pack"]
+    },
+    {
+      "id": "sale_25",
+      "start_date": "19-08-2027",
+      "end_date": "28-08-2027",
+      "packs": ["in_the_night_garden_pack", "teen_titans_go_pack", "ed_edd_eddy_pack"]
+    },
+    {
+      "id": "sale_26",
+      "start_date": "29-08-2027",
+      "end_date": "07-09-2027",
+      "packs": ["kungfu_evil_pack", "over_the_garden_wall_pack", "tokens_pack"]
+    },
+    {
+      "id": "sale_27",
+      "start_date": "08-09-2027",
+      "end_date": "17-09-2027",
+      "packs": ["monsters_inc_university_pack", "spongebob_pack", "gumball_pack"]
+    },
+    {
+      "id": "sale_28",
+      "start_date": "18-09-2027",
+      "end_date": "27-09-2027",
+      "packs": ["atlantis_pack", "cars_pack", "kungfu_pack"]
+    },
+    {
+      "id": "sale_29",
+      "start_date": "28-09-2027",
+      "end_date": "07-10-2027",
+      "packs": ["ben10_pack", "luca_pack", "frozen_pack"]
+    },
+    {
+      "id": "sale_30",
+      "start_date": "08-10-2027",
+      "end_date": "17-10-2027",
+      "packs": ["adventure_time_pack", "nemo_pack", "ratatouille_pack"]
+    },
+    {
+      "id": "sale_31",
+      "start_date": "18-10-2027",
+      "end_date": "27-10-2027",
+      "packs": ["httyd_pack", "wbb_pack", "regular_show_pack"]
+    },
+    {
+      "id": "sale_32",
+      "start_date": "28-10-2027",
+      "end_date": "06-11-2027",
+      "packs": ["httyd_2_pack", "veggie_tails_pack", "wreck_it_ralph_pack"]
+    },
+    {
+      "id": "sale_33",
+      "start_date": "07-11-2027",
+      "end_date": "16-11-2027",
+      "packs": ["angelo_rules_pack", "clarence_pack", "teen_titans_go_pack"]
+    },
+    {
+      "id": "sale_34",
+      "start_date": "17-11-2027",
+      "end_date": "26-11-2027",
+      "packs": ["in_the_night_garden_pack", "adventure_time_2_pack", "flapjack_pack"]
+    },
+    {
+      "id": "sale_35",
+      "start_date": "27-11-2027",
+      "end_date": "06-12-2027",
+      "packs": ["kungfu_evil_pack", "over_the_garden_wall_pack", "chowder_pack"]
+    },
+    {
+      "id": "sale_36",
+      "start_date": "07-12-2027",
+      "end_date": "16-12-2027",
+      "packs": ["courage_pack", "steven_universe_pack", "uncle_grandpa_pack"]
+    },
+    {
+      "id": "sale_37",
+      "start_date": "17-12-2027",
+      "end_date": "26-12-2027",
+      "packs": ["ed_edd_eddy_pack", "lion_king_pack", "monsters_inc_pack"]
+    },
+    {
+      "id": "sale_38",
+      "start_date": "27-12-2027",
+      "end_date": "31-12-2027",
+      "packs": ["httyd_dragons_pack", "encanto_pack", "ninja_turtles_pack"]
     }
   ]
 }
