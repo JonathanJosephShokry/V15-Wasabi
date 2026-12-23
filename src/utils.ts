@@ -1,4 +1,4 @@
-import { WasabiData, Member, Character, SportEvent, CraftingSet, PackSale } from './types';
+import { WasabiData, Member, Character, CraftingSet, PackSale, CardPack, EventOutcome } from './types';
 
 export function parseDate(dateStr: string): Date {
   if (!dateStr || dateStr.toLowerCase() === 'none' || dateStr === '________') {
@@ -97,29 +97,6 @@ export function getGlobalRank(memberId: string, data: WasabiData): number {
   ).size;
   
   return uniqueScoresAbove + 1;
-}
-
-export function getActiveSportEvent(data: WasabiData, date: Date): SportEvent | undefined {
-  return [...data.sportEvents]
-    .sort((a, b) => parseDate(b.startDate).getTime() - parseDate(a.startDate).getTime())
-    .find(event => {
-      const start = parseDate(event.startDate);
-      const end = parseDate(event.endDate);
-      end.setHours(23, 59, 59, 999);
-      return date >= start && date <= end && event.visible;
-    });
-}
-
-export function getLastFinishedSportEvent(data: WasabiData, date: Date): SportEvent | undefined {
-  const finished = data.sportEvents
-    .filter(event => {
-      const end = parseDate(event.endDate);
-      end.setHours(23, 59, 59, 999);
-      return end < date && event.visible;
-    })
-    .sort((a, b) => parseDate(b.endDate).getTime() - parseDate(a.endDate).getTime());
-  
-  return finished[0];
 }
 
 export function getActiveCraftingSet(data: WasabiData, now: Date): CraftingSet | undefined {
@@ -254,4 +231,61 @@ export function getCurrentCycle(now: Date): { startDate: Date; endDate: Date; da
   const daysRemaining = Math.max(0, Math.ceil((endDate.getTime() - now.getTime()) / (1000 * 60 * 60 * 24)));
   
   return { startDate, endDate, daysRemaining };
+}
+
+export interface ResolvedPackOutcome {
+  outcome: EventOutcome;
+  character: Character;
+  weight: number;
+  displayChance: string;
+}
+
+export function getPackOutcomesForCurrency(
+  pack: CardPack,
+  data: WasabiData,
+  currency: 'spice' | 'wabi'
+): { outcomes: ResolvedPackOutcome[]; removedCommon: boolean; removedRare: boolean } {
+  const resolved = pack.outcomes
+    .map(outcome => {
+      const character = data.characters.find(c => c.id === outcome.characterId);
+      if (!character) return null;
+      const weight = parseFloat(outcome.chance.replace('%', ''));
+      return {
+        outcome,
+        character,
+        weight: Number.isFinite(weight) && weight > 0 ? weight : 0
+      };
+    })
+    .filter((item): item is { outcome: EventOutcome; character: Character; weight: number } => item !== null);
+
+  let filtered = resolved;
+  let removedCommon = false;
+  let removedRare = false;
+
+  if (currency === 'wabi') {
+    const withoutCommon = filtered.filter(item => item.character.rarity !== 'common');
+    if (withoutCommon.length > 0 && withoutCommon.length < filtered.length) {
+      filtered = withoutCommon;
+      removedCommon = true;
+    }
+
+    const withoutRare = filtered.filter(item => item.character.rarity !== 'rare');
+    if (withoutRare.length > 0 && withoutRare.length < filtered.length) {
+      filtered = withoutRare;
+      removedRare = true;
+    }
+  }
+
+  const totalWeight = filtered.reduce((sum, item) => sum + item.weight, 0);
+
+  const outcomes: ResolvedPackOutcome[] = filtered.map(item => {
+    if (currency === 'spice' || totalWeight <= 0) {
+      return { ...item, displayChance: item.outcome.chance };
+    }
+    const normalized = (item.weight / totalWeight) * 100;
+    const displayChance = normalized < 0.01 ? '<0.01%' : `${Number(normalized.toFixed(2))}%`;
+    return { ...item, displayChance };
+  });
+
+  return { outcomes, removedCommon, removedRare };
 }

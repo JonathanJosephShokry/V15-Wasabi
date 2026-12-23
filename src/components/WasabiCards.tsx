@@ -4,8 +4,8 @@ import { motion, AnimatePresence } from 'motion/react';
 import gsap from 'gsap';
 import { useGSAP } from '@gsap/react';
 import { WasabiData, Character, Member, CollectionEntry, CardPack } from '../types';
-import { ArrowLeft, X, Trophy, BookOpen, Package, Zap, Sparkles, Clock, Plus, Dices, Medal, ChevronLeft, ChevronRight } from 'lucide-react';
-import { calcHiddenScore, getMemberTotalScore, formatRarity, formatDegree, getActiveCraftingRecipes, calculateDaysRemaining, getActiveCraftingSet, getActivePackSale, getTimeRemaining, getMemberIcon } from '../utils';
+import { ArrowLeft, X, Trophy, BookOpen, Package, Zap, Sparkles, Clock, Plus, Dices, Medal, ChevronLeft, ChevronRight, ShieldCheck } from 'lucide-react';
+import { calcHiddenScore, getMemberTotalScore, formatRarity, formatDegree, getActiveCraftingRecipes, calculateDaysRemaining, getActiveCraftingSet, getActivePackSale, getTimeRemaining, getMemberIcon, getPackOutcomesForCurrency } from '../utils';
 
 interface WasabiCardsProps {
   data: WasabiData;
@@ -170,6 +170,8 @@ export const WasabiCards: React.FC<WasabiCardsProps> = ({ data }) => {
   const [rarityReached, setRarityReached] = useState(-1);
   const [cardPhase, setCardPhase] = useState<'idle' | 'spinning' | 'flipping' | 'revealed'>('idle');
   const [pendingRoll, setPendingRoll] = useState<{ character: Character; finalRarityIndex: number } | null>(null);
+  const [packCurrencies, setPackCurrencies] = useState<Record<string, 'spice' | 'wabi'>>({});
+  const [rollingCurrency, setRollingCurrency] = useState<'spice' | 'wabi'>('spice');
 
   const rerollRef = useRef(0);
   const cardRef = useRef<HTMLDivElement>(null);
@@ -206,7 +208,10 @@ export const WasabiCards: React.FC<WasabiCardsProps> = ({ data }) => {
     return data.members.some(m => m.collection.some(entry => entry.characterId === characterId));
   };
 
-const handleRoll = (pack: CardPack) => {
+const handleRoll = (pack: CardPack, currency: 'spice' | 'wabi' = 'spice') => {
+  const { outcomes } = getPackOutcomesForCurrency(pack, data, currency);
+  if (outcomes.length === 0) return;
+
   setIsRolling(true);
   setShowRollResult(false);
   setRollResult(null);
@@ -214,46 +219,34 @@ const handleRoll = (pack: CardPack) => {
   setRarityReached(-1);
   setCardPhase('spinning');
   setRollingPack(pack);
+  setRollingCurrency(currency);
   rerollRef.current += 1;
-  
+
   // Kill any existing animations on the card
   gsap.killTweensOf(cardRef.current);
 
-  const parsedOutcomes = pack.outcomes.map(o => ({
-    characterId: o.characterId,
-    chance: parseFloat(o.chance.replace('%', '')),
-    raw: o.chance
-  }));
-
-  const totalChance = parsedOutcomes.reduce((sum, o) => sum + o.chance, 0);
+  const totalChance = outcomes.reduce((sum, o) => sum + o.weight, 0);
   const random = Math.random() * totalChance;
 
   let cumulative = 0;
-  let selectedOutcome = parsedOutcomes[0];
-  for (const outcome of parsedOutcomes) {
-    cumulative += outcome.chance;
+  let selectedOutcome = outcomes[0];
+  for (const outcome of outcomes) {
+    cumulative += outcome.weight;
     if (random <= cumulative) {
       selectedOutcome = outcome;
       break;
     }
   }
 
-  const character = data.characters.find(c => c.id === selectedOutcome.characterId);
-  if (character) {
-    const rarity = character.rarity;
-    const finalRarityIndex = 
-      rarity === 'common' ? 0 : 
-      rarity === 'rare' ? 1 : 
-      rarity === 'epic' ? 2 : 
-      rarity === 'legendary' ? 3 : 4;
+  const character = selectedOutcome.character;
+  const rarity = character.rarity;
+  const finalRarityIndex =
+    rarity === 'common' ? 0 :
+    rarity === 'rare' ? 1 :
+    rarity === 'epic' ? 2 :
+    rarity === 'legendary' ? 3 : 4;
 
-    setPendingRoll({ character, finalRarityIndex });
-  } else {
-    setTimeout(() => {
-      setIsRolling(false);
-      setRollingPack(null);
-    }, 500);
-  }
+  setPendingRoll({ character, finalRarityIndex });
 };
 
 useGSAP(() => {
@@ -343,8 +336,6 @@ useGSAP(() => {
       ? data.packs.filter(pack => activePackSale.packs.includes(pack.packageId))
       : [];
 
-    const visibleSportEvents = data.sportEvents.filter(e => e.visible);
-
     return (
       <div className="space-y-20">
         {/* Event Packs */}
@@ -362,68 +353,135 @@ useGSAP(() => {
 
           {visibleEventPacks.length > 0 ? (
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-              {visibleEventPacks.map((event: any, i: number) => (
-                <motion.div 
-                  key={i} 
-                  initial={{ opacity: 0, scale: 0.95 }}
-                  animate={{ opacity: 1, scale: 1 }}
-                  transition={{ delay: i * 0.1 }}
-                  className="bg-white/5 rounded-2xl overflow-hidden border border-white/10 transition-all hover:border-[#9FD356]/40 hover:shadow-2xl"
-                >
-                  <div className="relative h-48 overflow-hidden">
-                    <img src={`/icons/${event.banner}`} alt={event.name} className="w-full h-full object-cover transition-transform duration-700 hover:scale-110" />
-                    <div className="absolute inset-0 bg-gradient-to-t from-[#0d1117] via-transparent to-transparent"></div>
-                    <div className="absolute bottom-4 left-6">
-                      <h3 className="text-2xl font-black text-white drop-shadow-lg mb-1">{event.name}</h3>
-                      <div className="bg-[#9FD356]/20 border border-[#9FD356]/40 text-[#9FD356] px-3.5 py-1 rounded-full text-xs font-bold backdrop-blur-md inline-block">Pack Score: {event.score}</div>
-                    </div>
-                  </div>
-                  <div className="p-6">
-                    <div className="flex gap-4 items-center mb-6">
-                      <div className="flex items-center gap-1.5 px-3.5 py-1.5 bg-[#9FD356]/10 text-[#9FD356] border border-[#9FD356]/30 rounded-full font-bold text-sm">
-                        <img src="/icons/wabi-icon.png" alt="Wabi" className="w-4 h-4" />
-                        <span>{event.cost.wabi}</span>
-                      </div>
-                      <span className="text-[10px] text-white/30 font-black uppercase tracking-widest">or</span>
-                      <div className="flex items-center gap-1.5 px-3.5 py-1.5 bg-[#E8631A]/10 text-[#E8631A] border border-[#E8631A]/30 rounded-full font-bold text-sm">
-                        <img src="/icons/spice-icon.png" alt="Spice" className="w-4 h-4" />
-                        <span>{event.cost.spice}</span>
-                      </div>
-                    </div>
+              {visibleEventPacks.map((event: CardPack, i: number) => {
+                const selectedCurrency = packCurrencies[event.packageId] ?? 'spice';
+                const isSafeRoll = selectedCurrency === 'wabi';
+                const { outcomes: displayedOutcomes, removedCommon, removedRare } = getPackOutcomesForCurrency(event, data, selectedCurrency);
+                const removedText =
+                  removedCommon && removedRare
+                    ? 'Common & Rare removed'
+                    : removedCommon
+                    ? 'Common removed'
+                    : removedRare
+                    ? 'Rare removed'
+                    : 'No lower rarities to remove';
 
-                    <div className="space-y-3 mb-8">
-                      <div className="text-[10px] font-black text-white/40 uppercase tracking-[0.2em]">Possible Outcomes</div>
-                      <div className="grid gap-2">
-                        {event.outcomes.map((outcome: any, j: number) => {
-                          const char = data.characters.find((c: any) => c.id === outcome.characterId);
-                          if (!char) return null;
-                          return (
-                            <div key={j} className="flex items-center justify-between p-2 bg-white/5 rounded-lg border border-white/5">
-                              <div className="flex items-center gap-2">
-                                <img 
-                                  src={`/icons/${char.images.iron}`} 
-                                  alt={char.name} 
-                                  className="w-8 h-8 rounded object-cover" 
-                                />
-                                <span className="text-xs font-bold text-white/80">{char.name}</span>
-                              </div>
-                              <span className="text-[10px] font-black text-[#9FD356]">{outcome.chance}</span>
-                            </div>
-                          );
-                        })}
+                return (
+                  <motion.div
+                    key={event.packageId}
+                    initial={{ opacity: 0, scale: 0.95 }}
+                    animate={{ opacity: 1, scale: 1 }}
+                    transition={{ delay: i * 0.1 }}
+                    className={`bg-white/5 rounded-2xl overflow-hidden border transition-all hover:shadow-2xl flex flex-col ${
+                      isSafeRoll
+                        ? 'border-[#9FD356]/35 hover:border-[#9FD356]/60'
+                        : 'border-white/10 hover:border-[#E8631A]/40'
+                    }`}
+                  >
+                    <div className="relative h-48 overflow-hidden">
+                      <img src={`/icons/${event.banner}`} alt={event.name} className="w-full h-full object-cover transition-transform duration-700 hover:scale-110" />
+                      <div className="absolute inset-0 bg-gradient-to-t from-[#0d1117] via-transparent to-transparent"></div>
+                      <div className="absolute bottom-4 left-6">
+                        <h3 className="text-2xl font-black text-white drop-shadow-lg mb-1">{event.name}</h3>
+                        <div className="bg-[#9FD356]/20 border border-[#9FD356]/40 text-[#9FD356] px-3.5 py-1 rounded-full text-xs font-bold backdrop-blur-md inline-block">Pack Score: {event.score}</div>
                       </div>
                     </div>
+                    <div className="p-6 flex flex-col flex-1">
+                      <div className="grid grid-cols-2 gap-3 mb-6">
+                        <button
+                          type="button"
+                          aria-pressed={selectedCurrency === 'spice'}
+                          onClick={() => setPackCurrencies(prev => ({ ...prev, [event.packageId]: 'spice' }))}
+                          className={`flex items-center justify-center gap-2 px-3 py-2.5 rounded-xl border-2 font-bold text-sm transition-all cursor-pointer ${
+                            selectedCurrency === 'spice'
+                              ? 'bg-[#E8631A]/20 text-[#E8631A] border-[#E8631A] shadow-[0_0_16px_rgba(232,99,26,0.25)]'
+                              : 'bg-white/5 text-white/50 border-white/10 hover:border-white/25 hover:text-white/80'
+                          }`}
+                        >
+                          <img src="/icons/spice-icon.png" alt="Spice" className="w-4 h-4 shrink-0" />
+                          <span>{event.cost.spice}</span>
+                          <span className="text-[10px] font-black uppercase tracking-wider opacity-80">Spice</span>
+                        </button>
+                        <button
+                          type="button"
+                          aria-pressed={selectedCurrency === 'wabi'}
+                          onClick={() => setPackCurrencies(prev => ({ ...prev, [event.packageId]: 'wabi' }))}
+                          className={`flex items-center justify-center gap-2 px-3 py-2.5 rounded-xl border-2 font-bold text-sm transition-all cursor-pointer ${
+                            selectedCurrency === 'wabi'
+                              ? 'bg-[#9FD356]/20 text-[#9FD356] border-[#9FD356] shadow-[0_0_16px_rgba(159,211,86,0.25)]'
+                              : 'bg-white/5 text-white/50 border-white/10 hover:border-white/25 hover:text-white/80'
+                          }`}
+                        >
+                          <img src="/icons/wabi-icon.png" alt="Wabi" className="w-4 h-4 shrink-0" />
+                          <span>{event.cost.wabi}</span>
+                          <span className="text-[10px] font-black uppercase tracking-wider opacity-80">Wabi</span>
+                        </button>
+                      </div>
 
-                    <button 
-                      onClick={() => handleRoll(event)}
-                      className="w-full py-4 bg-[#9FD356] text-white rounded-xl font-black text-sm uppercase tracking-[0.2em] shadow-lg shadow-[#9FD356]/20 transition-all hover:bg-[#8B6F47] hover:-translate-y-1 active:scale-95 flex items-center justify-center gap-2"
-                    >
-                      <Dices size={18} />
-                      Roll for Card
-                    </button>
-                  </div>
-                </motion.div>
-              ))}
+                      <div className="space-y-3 mb-8 flex-1">
+                        <div className="flex flex-wrap items-center justify-between gap-x-2 gap-y-1">
+                          <div className="text-[10px] font-black text-white/40 uppercase tracking-[0.2em]">Possible Outcomes</div>
+                          {isSafeRoll && (
+                            <span className="inline-flex items-center gap-1 text-[10px] font-black text-[#9FD356] uppercase tracking-wider">
+                              <ShieldCheck size={12} className="shrink-0" />
+                              <span>{removedText}</span>
+                            </span>
+                          )}
+                        </div>
+                        <div className="grid gap-2">
+                          <AnimatePresence initial={false}>
+                            {displayedOutcomes.map(({ outcome, character: char, displayChance }) => (
+                              <motion.div
+                                key={`${event.packageId}-${outcome.characterId}`}
+                                layout
+                                initial={{ opacity: 0, y: -4 }}
+                                animate={{ opacity: 1, y: 0 }}
+                                exit={{ opacity: 0, y: 4 }}
+                                transition={{ duration: 0.18 }}
+                                className="flex items-center justify-between p-2 bg-white/5 rounded-lg border border-white/5"
+                              >
+                                <div className="flex items-center gap-2 min-w-0">
+                                  <img
+                                    src={`/icons/${char.images.iron}`}
+                                    alt={char.name}
+                                    className="w-8 h-8 rounded object-cover shrink-0"
+                                  />
+                                  <div className="min-w-0">
+                                    <div className="text-xs font-bold text-white/85 truncate">{char.name}</div>
+                                    <div
+                                      className="text-[9px] font-black uppercase tracking-wider"
+                                      style={{ color: rarities.find(r => r.name === char.rarity)?.color ?? '#9E9E9E' }}
+                                    >
+                                      {char.rarity}
+                                    </div>
+                                  </div>
+                                </div>
+                                <span className={`text-[10px] font-black shrink-0 ml-2 ${isSafeRoll ? 'text-[#9FD356]' : 'text-[#E8631A]'}`}>
+                                  {displayChance}
+                                </span>
+                              </motion.div>
+                            ))}
+                          </AnimatePresence>
+                        </div>
+                      </div>
+
+                      <button
+                        type="button"
+                        disabled={displayedOutcomes.length === 0}
+                        onClick={() => handleRoll(event, selectedCurrency)}
+                        className={`w-full py-4 text-white rounded-xl font-black text-sm uppercase tracking-[0.2em] shadow-lg transition-all hover:-translate-y-1 active:scale-95 flex items-center justify-center gap-2 cursor-pointer disabled:opacity-40 disabled:cursor-not-allowed ${
+                          isSafeRoll
+                            ? 'bg-[#9FD356] shadow-[#9FD356]/25 hover:bg-[#82b83e]'
+                            : 'bg-[#E8631A] shadow-[#E8631A]/25 hover:bg-[#cc5212]'
+                        }`}
+                      >
+                        {isSafeRoll ? <ShieldCheck size={18} /> : <Dices size={18} />}
+                        {isSafeRoll ? 'Safe Roll' : 'Roll for Card'}
+                      </button>
+                    </div>
+                  </motion.div>
+                );
+              })}
             </div>
           ) : (
             <div className="bg-white/5 border-2 border-dashed border-white/10 rounded-3xl p-20 text-center">
@@ -432,75 +490,6 @@ useGSAP(() => {
               <p className="text-white/45">Check back soon for the next season's events!</p>
             </div>
           )}
-        </div>
-
-        {/* Sport Events */}
-        <div className="space-y-12">
-          <div className="text-center">
-            <h2 className="text-4xl font-black mb-2">Wasabi Sport Events</h2>
-            <p className="text-white/45">Compete in physical challenges and win exclusive cards.</p>
-          </div>
-
-          <div className="grid grid-cols-1 gap-12 max-w-5xl mx-auto">
-            {visibleSportEvents.map((event, i) => (
-              <motion.div 
-                key={event.id}
-                initial={{ opacity: 0, y: 20 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ delay: i * 0.1 }}
-                className="bg-white/5 border border-white/10 rounded-[32px] p-8 md:p-12 relative overflow-hidden"
-              >
-                <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-[#E8631A] to-transparent opacity-30"></div>
-                
-                <div className="flex flex-col lg:flex-row gap-12">
-                  <div className="flex-1">
-                    <div className="flex items-center gap-4 mb-6">
-                      <div className="w-14 h-14 bg-[#E8631A]/10 rounded-2xl flex items-center justify-center text-[#E8631A]">
-                        <Trophy size={32} />
-                      </div>
-                      <div>
-                        <h3 className="text-3xl font-black text-white">{event.name}</h3>
-                        <p className="text-white/40 text-xs uppercase tracking-widest">{event.type} Challenge</p>
-                      </div>
-                    </div>
-                    <p className="text-white/60 text-lg mb-8 leading-relaxed">{event.description}</p>
-                    
-                    {/* Prizes */}
-                    {event.prizes && (
-                      <div className="space-y-4">
-                        <div className="text-[10px] font-black text-white/40 uppercase tracking-[0.2em]">Event Prizes</div>
-                        <div className="grid grid-cols-3 gap-3">
-                          {['1st', '2nd', '3rd'].map((place) => {
-                            const prize = (event.prizes as any)[place];
-                            if (!prize) return null;
-                            const char = data.characters.find(c => c.id === prize.characterId);
-                            if (!char) return null;
-                            const degree = prize.degree || 'iron';
-                            const degColors = data.cardConfig.degrees[degree];
-                            const imgSrc = char.images[degree] || char.images.iron;
-                            return (
-                              <div key={place} className="bg-white/5 p-3 rounded-xl border border-white/10 text-center">
-                                <div className={`text-[10px] font-black mb-2 uppercase tracking-widest ${
-                                  place === '1st' ? 'text-yellow-500' : 
-                                  place === '2nd' ? 'text-gray-400' : 'text-orange-500'
-                                }`}>
-                                  {place}
-                                </div>
-                                <div className="relative w-full aspect-[3/4] rounded-lg overflow-hidden border border-white/10 mb-2">
-                                  <img src={`/icons/${imgSrc}`} alt={char.name} className="w-full h-full object-cover" />
-                                </div>
-                                <div className="text-[8px] font-bold text-white/80 truncate">{char.name}</div>
-                              </div>
-                            );
-                          })}
-                        </div>
-                      </div>
-                    )}
-                  </div>
-                </div>
-              </motion.div>
-            ))}
-          </div>
         </div>
       </div>
     );
@@ -1143,6 +1132,14 @@ useGSAP(() => {
                     <div className="fixed inset-0 bg-white z-[100] pointer-events-none" style={{ animation: 'ws-flash 0.8s ease-out forwards' }} />
                   )}
 
+                  {/* Safe Roll indicator */}
+                  {rollingCurrency === 'wabi' && (
+                    <div className="flex items-center gap-2 text-[#9FD356] text-xs font-black uppercase tracking-[0.2em]">
+                      <ShieldCheck size={15} />
+                      <span>Safe Roll</span>
+                    </div>
+                  )}
+
                   {/* Rarity Bar */}
                   <div className="flex gap-1.5 w-full">
                   {rarities.map((r, i) => {
@@ -1260,13 +1257,18 @@ useGSAP(() => {
                         </p>
                     </div>
                     <div className="flex gap-4">
-                        <motion.button 
+                        <motion.button
                           whileHover={{ scale: 1.05 }}
                           whileTap={{ scale: 0.95 }}
-                          onClick={() => handleRoll(rollingPack)}
-                          className="px-8 py-3.5 bg-[#9FD356] text-white rounded-xl font-black text-sm uppercase tracking-widest shadow-[0_8px_20px_rgba(159,211,86,0.3)] transition-all hover:brightness-110"
+                          onClick={() => handleRoll(rollingPack, rollingCurrency)}
+                          className={`px-8 py-3.5 text-white rounded-xl font-black text-sm uppercase tracking-widest transition-all hover:brightness-110 inline-flex items-center gap-2 cursor-pointer ${
+                            rollingCurrency === 'wabi'
+                              ? 'bg-[#9FD356] shadow-[0_8px_20px_rgba(159,211,86,0.3)]'
+                              : 'bg-[#E8631A] shadow-[0_8px_20px_rgba(232,99,26,0.3)]'
+                          }`}
                         >
-                          Roll Again
+                          {rollingCurrency === 'wabi' && <ShieldCheck size={16} />}
+                          {rollingCurrency === 'wabi' ? 'Safe Roll Again' : 'Roll Again'}
                         </motion.button>
                         <motion.button 
                           whileHover={{ scale: 1.05 }}

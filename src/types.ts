@@ -39,7 +39,6 @@ export interface Member {
   role: 'leader' | 'normal';
   collection: CollectionEntry[];
   restricted?: boolean;
-  sportEventScore?: number;
   cycle_wabi?: number;
   cycle_spice?: number;
   last_wabi?: number;
@@ -65,15 +64,6 @@ export interface CardPack {
   outcomes: EventOutcome[];
 }
 
-export interface Training {
-  name: string;
-  description: string;
-  spice_price: number;
-  wabi_price?: number;
-  pdf_link?: string;
-  providedBy?: string;
-}
-
 export interface SpiceDeal {
   spice: number;
   egp: number;
@@ -85,14 +75,17 @@ export interface ProjectLeaderboardEntry {
   progress: number;
 }
 
+export interface ProjectReward {
+  work: string;
+  salary: number;
+}
+
 export interface Project {
   id: string;
   teamId: string;
   name: string;
   members: string[];
   description: string;
-  minimumWork: string;
-  baseSalary: number;
   currency?: 'wabi' | 'spice';
   unit?: string;
   startDate: string;
@@ -100,7 +93,7 @@ export interface Project {
   projectManagerId?: string;
   maxMembers: number;
   rules?: string[];
-  bonusSystem: { work: string; salary: number }[];
+  rewards: ProjectReward[];
   difficulty: 'Easy' | 'Medium' | 'Hard' | 'Extreme';
   end_date?: string;
   endDate?: string;
@@ -114,27 +107,6 @@ export interface TeamShopItem {
   image: string;
   wabiCost: number;
   description: string;
-}
-
-export interface Match {
-  id: string;
-  team1: string;
-  team2: string;
-  active: boolean;
-  date?: string;
-}
-
-export interface SportEvent {
-  id: string;
-  name: string;
-  description: string;
-  type: 'distance' | 'points';
-  startDate: string;
-  endDate: string;
-  visible: boolean;
-  upcomingMatches?: Match[];
-  prizes?: Record<string, { characterId: string; degree?: string }>;
-  winners?: { place: number; memberId: string; score: number }[];
 }
 
 export interface CraftingRecipe {
@@ -184,17 +156,16 @@ export interface DynamicData {
 
 export interface WasabiData {
   version: string;
+  christmas?: boolean;
   wasabiRulesLink?: string;
   cardConfig: CardConfig;
   characters: Character[];
   members: Member[];
   teams: Team[];
   packs: CardPack[];
-  trainings: Training[];
   spiceDeals: SpiceDeal[];
   projects: Project[];
   tss: TeamShopItem[];
-  sportEvents: SportEvent[];
   crafting_sets: CraftingSet[];
   pack_sales: PackSale[];
 }

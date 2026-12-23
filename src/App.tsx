@@ -6,7 +6,6 @@ import { MemberProfile } from './components/MemberProfile';
 import { ProjectDetails } from './components/ProjectDetails';
 import { AboutPage } from './components/AboutPage';
 import { WasabiCards } from './components/WasabiCards';
-import { TrainingPage } from './components/TrainingPage';
 import { Layout } from './components/Layout';
 import { WasabiData, DynamicData } from './types';
 import rawData from './data.json';
@@ -79,7 +78,7 @@ const App: React.FC = () => {
   return (
     <Router>
       <ScrollToTop />
-      <Layout version={data.version} wasabiRulesLink={data.wasabiRulesLink}>
+      <Layout version={data.version} wasabiRulesLink={data.wasabiRulesLink} christmas={Boolean(data.christmas)}>
         <Routes>
           <Route path="/" element={<Home data={data} />} />
           <Route path="/team/:teamId" element={<TeamPage data={data} />} />
@@ -87,7 +86,6 @@ const App: React.FC = () => {
           <Route path="/project/:projectId" element={<ProjectDetails data={data} />} />
           <Route path="/about" element={<AboutPage />} />
           <Route path="/cards" element={<WasabiCards data={data} />} />
-          <Route path="/training" element={<TrainingPage data={data} />} />
           <Route path="*" element={<Navigate to="/" replace />} />
         </Routes>
       </Layout>

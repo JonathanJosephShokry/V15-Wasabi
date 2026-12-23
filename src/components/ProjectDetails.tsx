@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { useParams, Link } from 'react-router-dom';
 import { motion } from 'motion/react';
 import { WasabiData, Member } from '../types';
-import { ArrowLeft, Clock, Users, Trophy } from 'lucide-react';
+import { ArrowLeft, Clock, Users, Trophy, AlertTriangle } from 'lucide-react';
 import { getProjectAge, getProjectTheme, getMemberIcon, getProjectLimitInfo } from '../utils';
 
 interface ProjectDetailsProps {
@@ -347,32 +347,44 @@ export const ProjectDetails: React.FC<ProjectDetailsProps> = ({ data }) => {
           </div>
 
           <div className="space-y-8">
-            {/* Requirements Section */}
+            {/* Rewards Section */}
             <section className="bg-white p-8 rounded-2xl border-2 border-[#E0E0E0] shadow-md">
-              <h3 className="text-xl font-bold text-[#6B5435] mb-6">Work Requirements</h3>
-              <div className="bg-[#FAFAFA] p-6 rounded-xl space-y-4">
-                <div className="flex justify-between items-center">
-                  <span className="text-sm font-bold text-[#666666]">Minimum Work:</span>
-                  <span className="font-bold text-[#6B5435]">{project.minimumWork}</span>
-                </div>
-                <div className="flex justify-between items-center">
-                  <span className="text-sm font-bold text-[#666666]">Base Salary:</span>
-                  {renderCurrency(project.baseSalary)}
-                </div>
+              <div className="flex items-center justify-between mb-6">
+                <h3 className="text-xl font-bold text-[#6B5435]">Rewards</h3>
+                <span className="text-xs font-bold uppercase tracking-wider text-[#8B6F47]">Salary</span>
               </div>
-            </section>
-
-            {/* Bonus System Section */}
-            <section className="bg-white p-8 rounded-2xl border-2 border-[#E0E0E0] shadow-md">
-              <h3 className="text-xl font-bold text-[#6B5435] mb-6">Bonus System</h3>
-              <div className="space-y-3">
-                {project.bonusSystem.map((bonus, i) => (
-                  <div key={i} className="bg-[#FAFAFA] p-4 rounded-xl border-l-4 border-[#9FD356] flex justify-between items-center transition-all hover:bg-[#F0F0F0] hover:border-[#E8631A]">
-                    <div className="font-bold text-[#2C2C2C]">{bonus.work}</div>
-                    {renderCurrency(bonus.salary)}
-                  </div>
-                ))}
-              </div>
+              {project.rewards && project.rewards.length > 0 ? (
+                <div className="space-y-3">
+                  {project.rewards.map((reward, i) => {
+                    const isMinimum = i === 0;
+                    return (
+                      <div
+                        key={i}
+                        className={`p-4 rounded-xl border-l-4 transition-all ${
+                          isMinimum
+                            ? 'bg-red-50/80 border border-red-200 border-l-red-500 hover:bg-red-50'
+                            : `bg-[#FAFAFA] hover:bg-[#F0F0F0] ${isSpiceProject ? 'border-[#E8631A]' : 'border-[#9FD356]'}`
+                        }`}
+                      >
+                        <div className="flex justify-between items-center gap-3">
+                          <div className="font-bold text-[#2C2C2C]">{reward.work}</div>
+                          <div className="shrink-0">{renderCurrency(reward.salary)}</div>
+                        </div>
+                        {isMinimum && (
+                          <div className="mt-2 pt-2 border-t border-red-200/70 flex items-center gap-1.5 text-xs font-semibold text-red-600">
+                            <AlertTriangle size={13} className="shrink-0 text-red-500" />
+                            <span>Minimum · Doing less results in a 10-day project ban</span>
+                          </div>
+                        )}
+                      </div>
+                    );
+                  })}
+                </div>
+              ) : (
+                <div className="bg-[#FAFAFA] p-6 rounded-xl text-center text-sm font-medium text-[#8B6F47]">
+                  No rewards listed yet.
+                </div>
+              )}
             </section>
           </div>
         </div>
