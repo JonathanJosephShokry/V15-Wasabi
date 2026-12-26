@@ -2345,6 +2345,13 @@
       "collection": []
     },
     {
+      "id": "member_shady_sedhom",
+      "name": "Shady Sedhom",
+      "teamId": "team1",
+      "role": "normal",
+      "collection": []
+    },
+    {
       "id": "member_mina",
       "name": "Mina",
       "teamId": "team2",

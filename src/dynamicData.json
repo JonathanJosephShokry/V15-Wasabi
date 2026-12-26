@@ -27,10 +27,10 @@
       "wabi": 187,
       "cycle_wabi": 0,
       "last_wabi": 187,
-      "spice": 50,
-      "cycle_spice": 10,
-      "last_spice": 40,
-      "exp": 31,
+      "spice": 64,
+      "cycle_spice": 14,
+      "last_spice": 50,
+      "exp": 32,
       "restricted": false
     },
     {
@@ -60,10 +60,10 @@
       "wabi": 141,
       "cycle_wabi": 0,
       "last_wabi": 141,
-      "spice": 62,
-      "cycle_spice": 7,
-      "last_spice": 55,
-      "exp": 31,
+      "spice": 67,
+      "cycle_spice": 5,
+      "last_spice": 62,
+      "exp": 32,
       "restricted": false
     },
     {
@@ -82,10 +82,10 @@
       "wabi": 377,
       "cycle_wabi": 0,
       "last_wabi": 377,
-      "spice": 323,
-      "cycle_spice": 60,
-      "last_spice": 263,
-      "exp": 31,
+      "spice": 354,
+      "cycle_spice": 31,
+      "last_spice": 323,
+      "exp": 32,
       "restricted": false
     },
     {
@@ -94,10 +94,10 @@
       "cycle_wabi": 0,
       "last_wabi": 85,
       "spice": 113,
-      "cycle_spice": 6,
-      "last_spice": 107,
+      "cycle_spice": 0,
+      "last_spice": 113,
       "exp": 27,
-      "restricted": false
+      "restricted": true
     },
     {
       "id": "member_marette",
@@ -126,10 +126,10 @@
       "wabi": 296,
       "cycle_wabi": 0,
       "last_wabi": 296,
-      "spice": 283,
+      "spice": 331,
       "cycle_spice": 48,
-      "last_spice": 235,
-      "exp": 30,
+      "last_spice": 283,
+      "exp": 31,
       "restricted": false
     },
     {
@@ -137,10 +137,10 @@
       "wabi": 401,
       "cycle_wabi": 0,
       "last_wabi": 401,
-      "spice": 161,
+      "spice": 194,
       "cycle_spice": 33,
-      "last_spice": 128,
-      "exp": 30,
+      "last_spice": 161,
+      "exp": 31,
       "restricted": false
     },
     {
@@ -159,10 +159,10 @@
       "wabi": 586,
       "cycle_wabi": 0,
       "last_wabi": 586,
-      "spice": 431,
-      "cycle_spice": 49,
-      "last_spice": 382,
-      "exp": 29,
+      "spice": 469,
+      "cycle_spice": 38,
+      "last_spice": 431,
+      "exp": 30,
       "restricted": false
     },
     {
@@ -181,10 +181,10 @@
       "wabi": 191,
       "cycle_wabi": 0,
       "last_wabi": 191,
-      "spice": 196,
-      "cycle_spice": 13,
-      "last_spice": 183,
-      "exp": 29,
+      "spice": 207,
+      "cycle_spice": 11,
+      "last_spice": 196,
+      "exp": 30,
       "restricted": false
     },
     {
@@ -192,10 +192,10 @@
       "wabi": 378,
       "cycle_wabi": 0,
       "last_wabi": 378,
-      "spice": 194,
-      "cycle_spice": 21,
-      "last_spice": 173,
-      "exp": 29,
+      "spice": 202,
+      "cycle_spice": 8,
+      "last_spice": 194,
+      "exp": 30,
       "restricted": false
     },
     {
@@ -203,10 +203,10 @@
       "wabi": 367,
       "cycle_wabi": 0,
       "last_wabi": 367,
-      "spice": 207,
-      "cycle_spice": 47,
-      "last_spice": 160,
-      "exp": 29,
+      "spice": 248,
+      "cycle_spice": 41,
+      "last_spice": 207,
+      "exp": 30,
       "restricted": false
     },
     {
@@ -225,10 +225,10 @@
       "wabi": 544,
       "cycle_wabi": 0,
       "last_wabi": 544,
-      "spice": 214,
-      "cycle_spice": 17,
-      "last_spice": 197,
-      "exp": 28,
+      "spice": 222,
+      "cycle_spice": 8,
+      "last_spice": 214,
+      "exp": 29,
       "restricted": false
     },
     {
@@ -247,21 +247,21 @@
       "wabi": 51,
       "cycle_wabi": 0,
       "last_wabi": 51,
-      "spice": 216,
-      "cycle_spice": 24,
-      "last_spice": 192,
-      "exp": 24,
+      "spice": 229,
+      "cycle_spice": 13,
+      "last_spice": 216,
+      "exp": 25,
       "restricted": false
     },
     {
       "id": "member_joy_magued",
       "wabi": 52,
       "cycle_wabi": 0,
-      "last_wabi": 51,
-      "spice": 0,
-      "cycle_spice": 0,
+      "last_wabi": 52,
+      "spice": 4,
+      "cycle_spice": 4,
       "last_spice": 0,
-      "exp": 18,
+      "exp": 19,
       "restricted": false
     },
     {
@@ -280,10 +280,10 @@
       "wabi": 126,
       "cycle_wabi": 0,
       "last_wabi": 126,
-      "spice": 247,
-      "cycle_spice": 20,
-      "last_spice": 227,
-      "exp": 26,
+      "spice": 265,
+      "cycle_spice": 18,
+      "last_spice": 247,
+      "exp": 27,
       "restricted": false
     },
     {
@@ -313,10 +313,10 @@
       "wabi": 326,
       "cycle_wabi": 0,
       "last_wabi": 326,
-      "spice": 163,
-      "cycle_spice": 21,
-      "last_spice": 142,
-      "exp": 24,
+      "spice": 186,
+      "cycle_spice": 23,
+      "last_spice": 163,
+      "exp": 25,
       "restricted": false
     },
     {
@@ -335,10 +335,10 @@
       "wabi": 13,
       "cycle_wabi": 0,
       "last_wabi": 13,
-      "spice": 24,
-      "cycle_spice": 0,
-      "last_spice": 23,
-      "exp": 14,
+      "spice": 28,
+      "cycle_spice": 4,
+      "last_spice": 24,
+      "exp": 15,
       "restricted": false
     },
     {
@@ -364,25 +364,36 @@
       "restricted": false
     },
     {
+      "id": "member_shady_sedhom",
+      "wabi": 0,
+      "cycle_wabi": 0,
+      "last_wabi": 0,
+      "spice": 2,
+      "cycle_spice": 2,
+      "last_spice": 0,
+      "exp": 1,
+      "restricted": false
+    },
+    {
       "id": "member_mina",
       "wabi": 43,
       "cycle_wabi": 0,
-      "last_wabi": 33,
-      "spice": 0,
-      "cycle_spice": 0,
+      "last_wabi": 43,
+      "spice": 4,
+      "cycle_spice": 4,
       "last_spice": 0,
-      "exp": 13,
+      "exp": 14,
       "restricted": false
     },
     {
       "id": "member_lucas",
       "wabi": 59,
       "cycle_wabi": 0,
-      "last_wabi": 49,
-      "spice": 0,
-      "cycle_spice": 0,
+      "last_wabi": 59,
+      "spice": 4,
+      "cycle_spice": 4,
       "last_spice": 0,
-      "exp": 10,
+      "exp": 11,
       "restricted": false
     },
     {
@@ -411,11 +422,11 @@
       "id": "member_bassem_mounir",
       "wabi": 55,
       "cycle_wabi": 0,
-      "last_wabi": 45,
-      "spice": 0,
-      "cycle_spice": 0,
+      "last_wabi": 55,
+      "spice": 4,
+      "cycle_spice": 4,
       "last_spice": 0,
-      "exp": 9,
+      "exp": 10,
       "restricted": false
     },
     {
@@ -467,23 +478,22 @@
     {
       "id": "proj-bible1.1",
       "members": [
-        "member_peter_boshra",
         "member_joren",
+        "member_mannuel",
         "member_yana",
         "member_philip",
-        "member_mannuel",
-        "member_carla_walaa",
-        "member_lydia_rafik_youssef",
         "member_karen",
         "member_daniel_walaa",
+        "member_joy_magued",
         "member_yasmine",
+        "member_venus",
+        "member_jonathan_john",
+        "member_lydia_rafik_youssef",
+        "member_peter_boshra",
+        "member_shady_sedhom",
         "member_chris_ramy"
       ],
       "leaderboard": [
-        {
-          "memberId": "member_joren",
-          "progress": 11
-        },
         {
           "memberId": "member_mannuel",
           "progress": 10
@@ -493,35 +503,51 @@
           "progress": 10
         },
         {
+          "memberId": "member_yana",
+          "progress": 10
+        },
+        {
           "memberId": "member_karen",
           "progress": 9
         },
         {
-          "memberId": "member_yana",
+          "memberId": "member_joren",
           "progress": 8
         },
         {
-          "memberId": "member_carla_walaa",
-          "progress": 5
-        },
-        {
-          "memberId": "member_lydia_rafik_youssef",
+          "memberId": "member_venus",
           "progress": 4
         },
         {
-          "memberId": "member_peter_boshra",
-          "progress": 3
-        },
-        {
-          "memberId": "member_yasmine",
-          "progress": 3
-        },
-        {
           "memberId": "member_daniel_walaa",
+          "progress": 3
+        },
+        {
+          "memberId": "member_joy_magued",
+          "progress": 3
+        },
+        {
+          "memberId": "member_jonathan_john",
+          "progress": 2
+        },
+        {
+          "memberId": "member_lydia_rafik_youssef",
           "progress": 2
         },
         {
           "memberId": "member_chris_ramy",
+          "progress": 1
+        },
+        {
+          "memberId": "member_peter_boshra",
+          "progress": 1
+        },
+        {
+          "memberId": "member_shady_sedhom",
+          "progress": 1
+        },
+        {
+          "memberId": "member_yasmine",
           "progress": 1
         }
       ]
@@ -551,69 +577,84 @@
     {
       "id": "proj-bible2",
       "members": [
-        "member_jonathan_joseph"
+        "member_jonathan_joseph",
+        "member_lucas",
+        "member_bassem_mounir",
+        "member_mina"
       ],
       "leaderboard": [
         {
           "memberId": "member_jonathan_joseph",
-          "progress": 4
+          "progress": 6
+        },
+        {
+          "memberId": "member_bassem_mounir",
+          "progress": 2
+        },
+        {
+          "memberId": "member_lucas",
+          "progress": 2
+        },
+        {
+          "memberId": "member_mina",
+          "progress": 2
         }
       ]
     },
     {
       "id": "proj-habits",
       "members": [
-        "member_joren",
-        "member_daniel_walaa",
-        "member_carla_walaa",
+        "member_jonathan_joseph",
+        "member_mannuel",
         "member_yana",
         "member_philip",
-        "member_mannuel",
         "member_lydia_rafik_youssef",
         "member_karen",
-        "member_jonathan_joseph",
-        "member_yasmine"
+        "member_daniel_walaa",
+        "member_yasmine",
+        "member_joren",
+        "member_carla_walaa"
       ],
       "leaderboard": [
         {
           "memberId": "member_mannuel",
-          "progress": 61
-        },
-        {
-          "memberId": "member_joren",
-          "progress": 56
+          "progress": 68
         },
         {
           "memberId": "member_philip",
-          "progress": 48
+          "progress": 47
         },
         {
           "memberId": "member_yana",
-          "progress": 35
+          "progress": 34
+        },
+        {
+          "memberId": "member_joren",
+          "progress": 31
         },
         {
           "memberId": "member_karen",
           "progress": 31
         },
         {
-          "memberId": "member_daniel_walaa",
-          "progress": 29
-        },
-        {
           "memberId": "member_jonathan_joseph",
-          "progress": 27
+          "progress": 17
         },
         {
           "memberId": "member_lydia_rafik_youssef",
-          "progress": 27
+          "progress": 17
         },
         {
-          "memberId": "member_yasmine",
-          "progress": 25
+          "memberId": "member_daniel_walaa",
+          "progress": 15
         },
         {
           "memberId": "member_carla_walaa",
-          "progress": 21
+          "progress": 14
+        },
+        {
+          "memberId": "member_yasmine",
+          "progress": 11
         }
       ]
     },
@@ -642,52 +683,51 @@
     {
       "id": "proj-study",
       "members": [
-        "member_philip",
         "member_mannuel",
-        "member_lydia_rafik_youssef",
         "member_venus",
+        "member_lydia_rafik_youssef",
         "member_karen",
+        "member_philip",
+        "member_peter_boshra",
         "member_carla_walaa",
-        "member_haneen",
-        "member_chris_ramy",
-        "member_peter_boshra"
+        "member_chris_ramy"
       ],
       "leaderboard": [
         {
-          "memberId": "member_venus",
-          "progress": 1390
-        },
-        {
-          "memberId": "member_carla_walaa",
-          "progress": 1290
+          "memberId": "member_mannuel",
+          "progress": 1110
         },
         {
           "memberId": "member_lydia_rafik_youssef",
-          "progress": 1120
+          "progress": 970
         },
         {
-          "memberId": "member_mannuel",
-          "progress": 1010
+          "memberId": "member_venus",
+          "progress": 750
         },
         {
           "memberId": "member_philip",
-          "progress": 760
-        },
-        {
-          "memberId": "member_karen",
           "progress": 730
         },
         {
-          "memberId": "member_peter_boshra",
-          "progress": 540
-        },
-        {
-          "memberId": "member_haneen",
-          "progress": 525
+          "memberId": "member_karen",
+          "progress": 690
         },
         {
           "memberId": "member_chris_ramy",
-          "progress": 370
+          "progress": 420
+        },
+        {
+          "memberId": "member_peter_boshra",
+          "progress": 420
+        },
+        {
+          "memberId": "member_carla_walaa",
+          "progress": 360
+        },
+        {
+          "memberId": "member_haneen",
+          "progress": 60
         }
       ]
     },
@@ -699,19 +739,15 @@
       "leaderboard": [
         {
           "memberId": "member_yana",
-          "progress": 1760
+          "progress": 1040
         },
         {
           "memberId": "member_daniel_walaa",
-          "progress": 1000
+          "progress": 730
         },
         {
           "memberId": "member_joren",
-          "progress": 712
-        },
-        {
-          "memberId": "member_jonathan_joseph",
-          "progress": 240
+          "progress": 561
         }
       ]
     },
@@ -723,7 +759,7 @@
       "leaderboard": [
         {
           "memberId": "member_joren",
-          "progress": 31
+          "progress": 22
         }
       ]
     },
@@ -732,90 +768,85 @@
       "members": [
         "member_venus",
         "member_joren",
-        "member_carla_walaa",
         "member_lydia_rafik_youssef",
+        "member_carla_walaa",
         "member_mannuel"
       ],
       "leaderboard": [
         {
-          "memberId": "member_joren",
-          "progress": 117
-        },
-        {
-          "memberId": "member_venus",
-          "progress": 58
-        },
-        {
           "memberId": "member_lydia_rafik_youssef",
-          "progress": 21
+          "progress": 87
         },
         {
           "memberId": "member_carla_walaa",
-          "progress": 15
+          "progress": 72
+        },
+        {
+          "memberId": "member_joren",
+          "progress": 49
+        },
+        {
+          "memberId": "member_venus",
+          "progress": 30
         },
         {
           "memberId": "member_mannuel",
-          "progress": 10
-        },
-        {
-          "memberId": "member_daniel_walaa",
-          "progress": 4
+          "progress": 11
         }
       ]
     },
     {
       "id": "tasbe7",
       "members": [
-        "member_yana",
-        "member_joren",
         "member_venus",
-        "member_philip",
         "member_yasmine",
-        "member_karen",
+        "member_yana",
+        "member_philip",
         "member_daniel_walaa",
-        "member_chris_ramy"
+        "member_chris_ramy",
+        "member_karen",
+        "member_joren"
       ],
       "leaderboard": [
         {
-          "memberId": "member_yasmine",
-          "progress": 494
-        },
-        {
           "memberId": "member_yana",
-          "progress": 365
+          "progress": 480
         },
         {
           "memberId": "member_philip",
           "progress": 245
         },
         {
-          "memberId": "member_joren",
-          "progress": 190
+          "memberId": "member_chris_ramy",
+          "progress": 240
         },
         {
-          "memberId": "member_daniel_walaa",
-          "progress": 150
+          "memberId": "member_yasmine",
+          "progress": 225
         },
         {
           "memberId": "member_venus",
-          "progress": 150
+          "progress": 110
         },
         {
-          "memberId": "member_chris_ramy",
-          "progress": 135
+          "memberId": "member_daniel_walaa",
+          "progress": 60
         },
         {
           "memberId": "member_karen",
           "progress": 45
+        },
+        {
+          "memberId": "member_joren",
+          "progress": 30
         }
       ]
     },
     {
       "id": "proj-chess",
       "members": [
-        "member_philip",
-        "member_joren",
         "member_mannuel",
+        "member_philip",
         "member_chris_ramy",
         "member_karen",
         "member_yana"
@@ -823,44 +854,39 @@
       "leaderboard": [
         {
           "memberId": "member_mannuel",
-          "progress": 69
+          "progress": 57
         },
         {
           "memberId": "member_philip",
-          "progress": 49
-        },
-        {
-          "memberId": "member_chris_ramy",
-          "progress": 33
-        },
-        {
-          "memberId": "member_joren",
           "progress": 8
         },
         {
           "memberId": "member_karen",
-          "progress": 8
+          "progress": 6
+        },
+        {
+          "memberId": "member_chris_ramy",
+          "progress": 4
+        },
+        {
+          "memberId": "member_joren",
+          "progress": 2
         },
         {
           "memberId": "member_yana",
-          "progress": 5
+          "progress": 2
         }
       ]
     },
     {
       "id": "proj-cooking",
       "members": [
-        "member_haneen",
         "member_joren"
       ],
       "leaderboard": [
         {
-          "memberId": "member_haneen",
-          "progress": 12
-        },
-        {
           "memberId": "member_joren",
-          "progress": 8
+          "progress": 3
         }
       ]
     },
