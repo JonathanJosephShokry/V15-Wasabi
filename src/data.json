@@ -54,6 +54,13 @@
       "images": { "iron": "James_P._Sullivan10.jpg", "bronze": "James_P._Sullivan20.jpg", "silver": "James_P._Sullivan30", "pearl": "James_P._Sullivan40", "gold": "James_P._Sullivan50", "jade": "James_P._Sullivan60", "sapphire": "James_P._Sullivan70", "ruby": "________", "emerald": "________", "diamond": "________" }
     },
     {
+      "id": "Mike_Wazowski",
+      "name": "Mike Wazowski",
+      "rarity": "epic",
+      "packageId": "monsters_inc_university_pack",
+      "images": { "iron": "Mike_Wazowski101.jpg", "bronze": "Mike_Wazowski200.jpg", "silver": "Mike_Wazowski300.jpg", "pearl": "Mike_Wazowski400.jpg", "gold": "Mike_Wazowski500.jpg", "jade": "Mike_Wazowski600.jpg", "sapphire": "Mike_Wazowski700.jpg", "ruby": "Mike_Wazowski800.jpg", "emerald": "Mike_Wazowski900.jpg", "diamond": "Mike_Wazowski1000.jpg" }
+    },
+    {
       "id": "terri_terryperry",
       "name": "terri_terryperry",
       "rarity": "common",
@@ -1934,7 +1941,7 @@
       "id": "member_samih_nasser",
       "name": "Samih",
       "teamId": "team1",
-      "role": "leader",
+      "role": "normal",
       "collection": [
         { "characterId": "charlie", "degree": "iron", "count": 1, "state": "profile" },
         { "characterId": "larry", "degree": "iron", "count": 1 },
@@ -1981,7 +1988,7 @@
       "id": "member_joren",
       "name": "Joren",
       "teamId": "team1",
-      "role": "normal",
+      "role": "leader",
       "collection": [
         { "characterId": "emile", "degree": "gold", "count": 1, "state": "profile"},
         { "characterId": "craboo", "degree": "iron", "count": 1, "state": "fav"},
@@ -2051,7 +2058,7 @@
       "id": "member_philip",
       "name": "Philo",
       "teamId": "team1",
-      "role": "normal",
+      "role": "leader",
       "collection": [
         { "characterId": "remy", "degree": "silver", "count": 1, "state": "profile" },
         { "characterId": "horst", "degree": "silver", "count": 1 },
@@ -2355,7 +2362,7 @@
       "id": "member_mina",
       "name": "Mina",
       "teamId": "team2",
-      "role": "leader",
+      "role": "normal",
       "collection": [{ "characterId": "chloe", "degree": "iron", "count": 1, "state": "profile" }]
     },
     {
@@ -2690,8 +2697,9 @@
         { "characterId": "don_carlton", "chance": "12.5%" },
         { "characterId": "art", "chance": "15%" },
         { "characterId": "Johnny_Worthington", "chance": "15%" },
-        { "characterId": "James_P._Sullivan", "chance": "7.5%" },
-        { "characterId": "randall_boggs", "chance": "7.5%" },
+        { "characterId": "Mike_Wazowski", "chance": "5%" },
+        { "characterId": "James_P._Sullivan", "chance": "5%" },
+        { "characterId": "randall_boggs", "chance": "5%" },
         { "characterId": "dean_hardscrabble", "chance": "4.9%" },
         { "characterId": "frank_mccay", "chance": "0.1%" }
       ]
@@ -3239,8 +3247,8 @@
       "packageId": "tutter_themouse_pack",
       "name": "Tutter Themouse",
       "banner": "Tutter_themouse_banner.jpg",
-      "score": 7,
-      "cost": { "wabi": 5, "spice": 7 },
+      "score": 5,
+      "cost": { "wabi": 5, "spice": 10 },
       "outcomes": [
         { "characterId": "tutter_themouse", "chance": "100%" }
       ]
