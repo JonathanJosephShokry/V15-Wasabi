@@ -2502,24 +2502,6 @@
       "difficulty": "Medium"
     },
     {
-      "id": "proj-study++",
-      "teamId": "team1",
-      "name": "Study++",
-      "description": "Acedemic study on a timer app",
-      "currency": "spice",
-      "unit": "minutes",
-      "startDate": "08-11-2026",
-      "active": true,
-      "projectManagerId": "member_jonathan_joseph",
-      "maxMembers": 7,
-      "rules": ["Use a timer app to track study sessions.", "Any focused study time is counted", "Minimum 24 hours per 10-day cycle."],
-      "rewards": [
-        { "work": "Study 24 hours", "salary": 18 },
-        { "work": "Max 60 hours (for 32 spice)", "salary": 32 }
-      ],
-      "difficulty": "Hard"
-    },
-    {
       "id": "proj-languages",
       "teamId": "team1",
       "name": "Languages",

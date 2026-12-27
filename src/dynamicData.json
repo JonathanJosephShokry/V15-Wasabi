@@ -732,26 +732,6 @@
       ]
     },
     {
-      "id": "proj-study++",
-      "members": [
-        "member_yana"
-      ],
-      "leaderboard": [
-        {
-          "memberId": "member_yana",
-          "progress": 1040
-        },
-        {
-          "memberId": "member_daniel_walaa",
-          "progress": 730
-        },
-        {
-          "memberId": "member_joren",
-          "progress": 561
-        }
-      ]
-    },
-    {
       "id": "proj-languages",
       "members": [
         "member_joren"
