@@ -29,6 +29,41 @@
       "images": { "iron": "________", "bronze": "________", "silver": "________", "pearl": "________", "gold": "________", "jade": "________", "sapphire": "________", "ruby": "________", "emerald": "________", "diamond": "________" }
     },
 
+    {
+      "id": "eret",
+      "name": "Eret",
+      "rarity": "common",
+      "packageId": "httyd_2_pack",
+      "images": { "iron": "eret10.jpg", "bronze": "________", "silver": "________", "pearl": "________", "gold": "________", "jade": "________", "sapphire": "________", "ruby": "________", "emerald": "________", "diamond": "________" }
+    },
+    {
+      "id": "astrid_hofferson",
+      "name": "Astrid Hofferson",
+      "rarity": "rare",
+      "packageId": "httyd_2_pack",
+      "images": { "iron": "astrid_hofferson.jpg", "bronze": "________", "silver": "________", "pearl": "________", "gold": "________", "jade": "________", "sapphire": "________", "ruby": "________", "emerald": "________", "diamond": "________" }
+    },
+    {
+      "id": "valka",
+      "name": "Valka",
+      "rarity": "epic",
+      "packageId": "httyd_2_pack",
+      "images": { "iron": "valka.jpg", "bronze": "________", "silver": "________", "pearl": "________", "gold": "________", "jade": "________", "sapphire": "________", "ruby": "________", "emerald": "________", "diamond": "________" }
+    },
+    {
+      "id": "stoick_the_vast",
+      "name": "Stoick The Vast",
+      "rarity": "legendary",
+      "packageId": "httyd_2_pack",
+      "images": { "iron": "stoick_the_vast.jpg", "bronze": "________", "silver": "________", "pearl": "________", "gold": "________", "jade": "________", "sapphire": "________", "ruby": "________", "emerald": "________", "diamond": "________" }
+    },
+    {
+      "id": "alpha_toothless",
+      "name": "Alpha Toothless",
+      "rarity": "never",
+      "packageId": "httyd_2_pack",
+      "images": { "iron": "alpha_toothless.jpg", "bronze": "________", "silver": "________", "pearl": "________", "gold": "________", "jade": "________", "sapphire": "________", "ruby": "________", "emerald": "________", "diamond": "________" }
+    },
 
     {
       "id": "tutter_themouse",
