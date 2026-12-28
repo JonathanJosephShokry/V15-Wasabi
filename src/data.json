@@ -1833,8 +1833,8 @@
       "images": { "iron": "splitToken.jpg", "bronze": "splitToken.jpg", "silver": "splitToken.jpg", "pearl": "splitToken.jpg", "gold": "splitToken.jpg", "jade": "splitToken.jpg", "sapphire": "splitToken.jpg", "ruby": "splitToken.jpg", "emerald": "splitToken.jpg", "diamond": "splitToken.jpg" }
     },
     {
-      "id": "best_of_7",
-      "name": "Best of 7",
+      "id": "best_of_7_token",
+      "name": "Best of 7 Token",
       "rarity": "never",
       "packageId": "tokens_pack",
       "images": { "iron": "best_of_7_token.jpg", "bronze": "best_of_7_token.jpg", "silver": "best_of_7_token.jpg", "pearl": "best_of_7_token.jpg", "gold": "best_of_7_token.jpg", "jade": "best_of_7_token.jpg", "sapphire": "best_of_7_token.jpg", "ruby": "best_of_7_token.jpg", "emerald": "best_of_7_token.jpg", "diamond": "best_of_7_token.jpg" }
@@ -2021,7 +2021,7 @@
         { "characterId": "stormfly", "degree": "bronze", "count": 1 },
         { "characterId": "crush", "degree": "iron", "count": 1 },
 
-
+        { "characterId": "best_of_7_token", "degree": "iron", "count": 1 },
         { "characterId": "common_token", "degree": "iron", "count": 2 },
         { "characterId": "rare_token", "degree": "iron", "count": 2 }
       ]
@@ -2131,12 +2131,15 @@
         { "characterId": "junior", "degree": "iron", "count": 1 },
         { "characterId": "skinner", "degree": "silver", "count": 1, "state": "profile"},
         { "characterId": "skinner", "degree": "bronze", "count": 1 },
+        { "characterId": "valka", "degree": "iron", "count": 1 },
 
         { "characterId": "jimmy", "degree": "iron", "count": 1 },
         { "characterId": "larry_the_cucumber", "degree": "bronze", "count": 1 },
         { "characterId": "igglepiggle", "degree": "iron", "count": 1 },
         { "characterId": "pizza_steve", "degree": "bronze", "count": 1 },
         { "characterId": "belly_bag", "degree": "bronze", "count": 1 },
+
+        { "characterId": "best_of_7_token", "degree": "iron", "count": 1 },
         { "characterId": "common_token", "degree": "iron", "count": 4 },
         { "characterId": "common_token", "degree": "bronze", "count": 4 },
         { "characterId": "rare_token", "degree": "iron", "count": 6 }
@@ -2161,6 +2164,7 @@
         { "characterId": "monkey", "degree": "iron", "count": 1 },
         { "characterId": "shen", "degree": "pearl", "count": 1, "state": "profile" },
         { "characterId": "chameleon", "degree": "silver", "count": 1 },
+        { "characterId": "valka", "degree": "iron", "count": 1 },
         { "characterId": "muscleman", "degree": "iron", "count": 1 },
         { "characterId": "upsy_daisy", "degree": "iron", "count": 1 },
 
@@ -2169,6 +2173,7 @@
         { "characterId": "randall", "degree": "pearl", "count": 1 },
         { "characterId": "colette", "degree": "iron", "count": 1 },
 
+        { "characterId": "best_of_7_token", "degree": "iron", "count": 1 },
         { "characterId": "rare_token", "degree": "iron", "count": 4 },
         { "characterId": "common_token", "degree": "bronze", "count": 3 }
       ]
@@ -2488,7 +2493,6 @@
       "currency": "spice",
       "unit": "minutes",
       "startDate": "01-03-2026",
-      "end_date": "01-07-2027",
       "active": true,
       "projectManagerId": "member_jonathan_joseph",
       "maxMembers": 14,
@@ -2658,13 +2662,13 @@
   "tss": [
     { "id": "tss-1", "teamId": "team1", "name": "El Barak Meal", "image": "ElBaraka.jpg", "wabiCost": 350, "description": "Good food" },
     { "id": "tss-2", "teamId": "team1", "name": "El Wahsh Meal", "image": "ElWahsh.jpg", "wabiCost": 350, "description": "Good food" },
-    { "id": "tss-3", "teamId": "team1", "name": "Tennis ", "image": "Tennis.jpg", "wabiCost": 100, "description": "Good food"},
-    { "id": "tss-4", "teamId": "team1", "name": "3etra", "image": "3etra", "wabiCost": 350, "description": "Good food"},
+    { "id": "tss-4", "teamId": "team1", "name": "3etra", "image": "3etra.jpg", "wabiCost": 350, "description": "Good food"},
+        { "id": "tss-3", "teamId": "team1", "name": "Tennis ", "image": "Tennis.jpg", "wabiCost": 100, "description": "Good sport"},
     { "id": "tss-5", "teamId": "team1", "name": "Padel", "image": "Padel.jpg", "wabiCost": 100, "description": "Good sport" },
     { "id": "tss-6", "teamId": "team1", "name": "Bowling", "image": "Bowling.jpg", "wabiCost": 200, "description": "Good sport" },
     { "id": "tss-7", "teamId": "team1", "name": "Paintball War", "image": "Paintball.jpg", "wabiCost": 450, "description": "Good sport"},
     { "id": "tss-8", "teamId": "team1", "name": "Go-Kart Racing", "image": "GoKart.jpg", "wabiCost": 500, "description": "Good sport"},
-    { "id": "tss-9", "teamId": "team1", "name": "Book", "image": "Books.jpg", "wabiCost": 250, "description": "Choose a new book"}
+    { "id": "tss-9", "teamId": "team1", "name": "Book", "image": "Book.jpg", "wabiCost": 250, "description": "Choose a new book"}
 
   ],
   "packs": [
@@ -2681,7 +2685,7 @@
         { "characterId": "legendary_token", "chance": "4.9%" },
         { "characterId": "never_token", "chance": "0.1%" },
         { "characterId": "split_token", "chance": "0.1%" },
-        { "characterId": "best_of_7", "chance": "0.1%" }
+        { "characterId": "best_of_7_token", "chance": "0.1%" }
       ]
     },
     {
