@@ -267,21 +267,21 @@
       "name": "George Sanderson",
       "rarity": "common",
       "packageId": "monsters_inc_pack",
-      "images": { "iron": "george_sanderson10.jpg", "bronze": "________", "silver": "________", "pearl": "________", "gold": "________", "jade": "________", "sapphire": "________", "ruby": "________", "emerald": "________", "diamond": "________" }
+      "images": { "iron": "george_sanderson10.jpg", "bronze": "george_sanderson20.jpg", "silver": "________", "pearl": "________", "gold": "________", "jade": "________", "sapphire": "________", "ruby": "________", "emerald": "________", "diamond": "________" }
     },
     {
       "id": "randall",
       "name": "Randall",
       "rarity": "rare",
       "packageId": "monsters_inc_pack",
-      "images": { "iron": "randal10.jpg", "bronze": "________", "silver": "________", "pearl": "________", "gold": "________", "jade": "________", "sapphire": "________", "ruby": "________", "emerald": "________", "diamond": "________" }
+      "images": { "iron": "randal10.jpg", "bronze": "randal20.jpg", "silver": "randal30.jpg", "pearl": "________", "gold": "________", "jade": "________", "sapphire": "________", "ruby": "________", "emerald": "________", "diamond": "________" }
     },
     {
       "id": "james_p_sullivan",
       "name": "James P. Sullivan",
       "rarity": "epic",
       "packageId": "monsters_inc_pack",
-      "images": { "iron": "james_p_sullivan10.jpg", "bronze": "________", "silver": "________", "pearl": "________", "gold": "________", "jade": "________", "sapphire": "________", "ruby": "________", "emerald": "________", "diamond": "________" }
+      "images": { "iron": "james_p_sullivan10.jpg", "bronze": "james_p_sullivan20.jpg", "silver": "________", "pearl": "________", "gold": "________", "jade": "________", "sapphire": "________", "ruby": "________", "emerald": "________", "diamond": "________" }
     },
     {
       "id": "mike_wazowski",
@@ -303,14 +303,14 @@
       "name": "Terrible Terror",
       "rarity": "common",
       "packageId": "httyd_dragons_pack",
-      "images": { "iron": "terrible_terror10.jpg", "bronze": "________", "silver": "________", "pearl": "________", "gold": "________", "jade": "________", "sapphire": "________", "ruby": "________", "emerald": "________", "diamond": "________" }
+      "images": { "iron": "terrible_terror10.jpg", "bronze": "terrible_terror20.jpg", "silver": "terrible_terror30.jpg", "pearl": "________", "gold": "________", "jade": "________", "sapphire": "________", "ruby": "________", "emerald": "________", "diamond": "________" }
     },
     {
       "id": "meatlug",
       "name": "Meatlug",
       "rarity": "common",
       "packageId": "httyd_dragons_pack",
-      "images": { "iron": "meatlug10.jpg", "bronze": "________", "silver": "________", "pearl": "________", "gold": "________", "jade": "________", "sapphire": "________", "ruby": "________", "emerald": "________", "diamond": "________" }
+      "images": { "iron": "meatlug10.jpg", "bronze": "meatlug20.jpg", "silver": "________", "pearl": "________", "gold": "________", "jade": "________", "sapphire": "________", "ruby": "________", "emerald": "________", "diamond": "________" }
     },
     {
       "id": "barf_and_belch",
@@ -338,7 +338,7 @@
       "name": "Stormfly",
       "rarity": "epic",
       "packageId": "httyd_dragons_pack",
-      "images": { "iron": "stormfly10.jpg", "bronze": "________", "silver": "________", "pearl": "________", "gold": "________", "jade": "________", "sapphire": "________", "ruby": "________", "emerald": "________", "diamond": "________" }
+      "images": { "iron": "stormfly10.jpg", "bronze": "stormfly20.jpg", "silver": "________", "pearl": "________", "gold": "________", "jade": "________", "sapphire": "________", "ruby": "________", "emerald": "________", "diamond": "________" }
     },
     {
       "id": "toothless",
