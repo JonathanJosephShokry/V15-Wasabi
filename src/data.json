@@ -231,14 +231,14 @@
       "name": "Pumbaa",
       "rarity": "common",
       "packageId": "lion_king_pack",
-      "images": { "iron": "pumpaa10.jpg", "bronze": "________", "silver": "________", "pearl": "________", "gold": "________", "jade": "________", "sapphire": "________", "ruby": "________", "emerald": "________", "diamond": "________" }
+      "images": { "iron": "pumpaa10.jpg", "bronze": "pumpaa20.jpg", "silver": "________", "pearl": "________", "gold": "________", "jade": "________", "sapphire": "________", "ruby": "________", "emerald": "________", "diamond": "________" }
     },
     {
       "id": "timon",
       "name": "Timon",
       "rarity": "rare",
       "packageId": "lion_king_pack",
-      "images": { "iron": "timon10.jpg", "bronze": "________", "silver": "________", "pearl": "________", "gold": "________", "jade": "________", "sapphire": "________", "ruby": "________", "emerald": "________", "diamond": "________" }
+      "images": { "iron": "timon10.jpg", "bronze": "timon20.jpg", "silver": "timon30.jpg", "pearl": "________", "gold": "________", "jade": "________", "sapphire": "________", "ruby": "________", "emerald": "________", "diamond": "________" }
     },
     {
       "id": "scar",
@@ -267,14 +267,14 @@
       "name": "George Sanderson",
       "rarity": "common",
       "packageId": "monsters_inc_pack",
-      "images": { "iron": "george_sanderson10.jpg", "bronze": "george_sanderson20.jpg", "silver": "________", "pearl": "________", "gold": "________", "jade": "________", "sapphire": "________", "ruby": "________", "emerald": "________", "diamond": "________" }
+      "images": { "iron": "george_sanderson10.jpg", "bronze": "george_sanderson20.jpg", "silver": "george_sanderson30.jpg", "pearl": "george_sanderson40.jpg", "gold": "george_sanderson50.jpg", "jade": "________", "sapphire": "________", "ruby": "________", "emerald": "________", "diamond": "________" }
     },
     {
       "id": "randall",
       "name": "Randall",
       "rarity": "rare",
       "packageId": "monsters_inc_pack",
-      "images": { "iron": "randal10.jpg", "bronze": "randal20.jpg", "silver": "randal30.jpg", "pearl": "________", "gold": "________", "jade": "________", "sapphire": "________", "ruby": "________", "emerald": "________", "diamond": "________" }
+      "images": { "iron": "randal10.jpg", "bronze": "randal20.jpg", "silver": "randal30.jpg", "pearl": "randal40.jpg", "gold": "randal50.jpg", "jade": "randal60.jpg", "sapphire": "________", "ruby": "________", "emerald": "________", "diamond": "________" }
     },
     {
       "id": "james_p_sullivan",
@@ -2242,8 +2242,9 @@
         { "characterId": "james_p_sullivan", "degree": "bronze", "count": 1 },
         { "characterId": "randall", "degree": "pearl", "count": 1 },
         { "characterId": "colette", "degree": "iron", "count": 1 },
+
         { "characterId": "James_P._Sullivan", "degree": "silver", "count": 1 },
-        { "characterId": "don_carlton", "degree": "bronze", "count": 1 },
+        { "characterId": "don_carlton", "degree": "iron", "count": 1 },
         { "characterId": "Mike_Wazowski", "degree": "silver", "count": 1 },
         { "characterId": "Johnny_Worthington", "degree": "iron", "count": 1 },
         { "characterId": "Johnny_Worthington", "degree": "bronze", "count": 1 },
@@ -2255,6 +2256,7 @@
         { "characterId": "randall_boggs", "degree": "silver", "count": 1 },
         { "characterId": "squishy", "degree": "iron", "count": 1 },
         { "characterId": "squishy", "degree": "bronze", "count": 1 },
+        { "characterId": "dean_hardscrabble", "degree": "iron", "count": 1 },
 
         { "characterId": "rare_token", "degree": "iron", "count": 4 },
         { "characterId": "common_token", "degree": "bronze", "count": 3 }
