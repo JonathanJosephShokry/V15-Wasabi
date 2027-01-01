@@ -1875,6 +1875,13 @@
       "images": { "iron": "best_of_7_token.jpg", "bronze": "best_of_7_token.jpg", "silver": "best_of_7_token.jpg", "pearl": "best_of_7_token.jpg", "gold": "best_of_7_token.jpg", "jade": "best_of_7_token.jpg", "sapphire": "best_of_7_token.jpg", "ruby": "best_of_7_token.jpg", "emerald": "best_of_7_token.jpg", "diamond": "best_of_7_token.jpg" }
     },
     {
+      "id": "any_pack_token",
+      "name": "Any Pack Token",
+      "rarity": "never",
+      "packageId": "tokens_pack",
+      "images": { "iron": "any_pack_token.jpg", "bronze": "any_pack_token.jpg", "silver": "any_pack_token.jpg", "pearl": "any_pack_token.jpg", "gold": "any_pack_token.jpg", "jade": "any_pack_token.jpg", "sapphire": "any_pack_token.jpg", "ruby": "any_pack_token.jpg", "emerald": "any_pack_token.jpg", "diamond": "any_pack_token.jpg" }
+    },
+    {
       "id": "bmo",
       "name": "BMO",
       "rarity": "rare",
@@ -1957,17 +1964,23 @@
         { "characterId": "manetti", "degree": "iron", "count": 1, "state": "trade"},
         { "characterId": "skinner", "degree": "bronze", "count": 1, "state": "trade"},
         { "characterId": "igglepiggle", "degree": "bronze", "count": 1, "state": "trade" },
-
         { "characterId": "terrible_terror", "degree": "silver", "count": 1 },
         { "characterId": "terrible_terror", "degree": "iron", "count": 1 },
         { "characterId": "barf_and_belch", "degree": "iron", "count": 1 },
-
         { "characterId": "george_sanderson", "degree": "pearl", "count": 1, "state": "none" },
         { "characterId": "george_sanderson", "degree": "iron", "count": 1, "state": "none" },
         { "characterId": "james_p_sullivan", "degree": "bronze", "count": 1, "state": "none" },
         { "characterId": "james_p_sullivan", "degree": "iron", "count": 1, "state": "none" },
         { "characterId": "randall", "degree": "silver", "count": 1, "state": "none" },
         { "characterId": "randall", "degree": "bronze", "count": 1, "state": "none" },
+
+        { "characterId": "randall_boggs", "degree": "bronze", "count": 1 },
+        { "characterId": "terri_terryperry", "degree": "bronze", "count": 1 },
+        { "characterId": "art", "degree": "iron", "count": 1 },
+        { "characterId": "squishy", "degree": "iron", "count": 1 },
+        { "characterId": "slug", "degree": "bronze", "count": 1 },
+        { "characterId": "dean_hardscrabble", "degree": "iron", "count": 1 },
+        { "characterId": "don_carlton", "degree": "bronze", "count": 1 },
 
         { "characterId": "rare_token", "degree": "iron", "count": 2, "state": "trade" },
         { "characterId": "common_token", "degree": "bronze", "count": 1, "state": "trade" }
@@ -2103,7 +2116,6 @@
         { "characterId": "pu", "degree": "silver", "count": 1 },
         { "characterId": "upsy_daisy", "degree": "pearl", "count": 1 },
         { "characterId": "makka_pakka", "degree": "silver", "count": 1 },
-
         { "characterId": "scar", "degree": "iron", "count": 1 },
         { "characterId": "pumbaa", "degree": "iron", "count": 1 },
         { "characterId": "pumbaa", "degree": "bronze", "count": 1 },
@@ -2114,6 +2126,25 @@
         { "characterId": "george_sanderson", "degree": "silver", "count": 1 },
         { "characterId": "george_sanderson", "degree": "bronze", "count": 1 },
         { "characterId": "randall", "degree": "pearl", "count": 1 },
+
+        { "characterId": "art", "degree": "iron", "count": 1 },
+        { "characterId": "art", "degree": "pearl", "count": 1 },
+        { "characterId": "Johnny_Worthington", "degree": "iron", "count": 1 },
+        { "characterId": "Johnny_Worthington", "degree": "bronze", "count": 1 },
+        { "characterId": "Johnny_Worthington", "degree": "silver", "count": 1 },
+        { "characterId": "James_P._Sullivan", "degree": "iron", "count": 1 },
+        { "characterId": "terri_terryperry", "degree": "bronze", "count": 1 },
+        { "characterId": "dean_hardscrabble", "degree": "iron", "count": 1 },
+        { "characterId": "dean_hardscrabble", "degree": "bronze", "count": 1 },
+        { "characterId": "squishy", "degree": "pearl", "count": 1 },
+        { "characterId": "don_carlton", "degree": "bronze", "count": 1 },
+        { "characterId": "don_carlton", "degree": "pearl", "count": 1 },
+        { "characterId": "slug", "degree": "iron", "count": 1 },
+        { "characterId": "slug", "degree": "silver", "count": 1 },
+        { "characterId": "randall_boggs", "degree": "iron", "count": 1 },
+        { "characterId": "randall_boggs", "degree": "bronze", "count": 1 },
+        { "characterId": "Mike_Wazowski", "degree": "silver", "count": 1 },
+        { "characterId": "tutter_themouse", "degree": "silver", "count": 1 },
 
         { "characterId": "rare_token", "degree": "iron", "count": 4 },
         { "characterId": "common_token", "degree": "iron", "count": 3 }
@@ -2168,13 +2199,14 @@
         { "characterId": "skinner", "degree": "silver", "count": 1, "state": "profile"},
         { "characterId": "skinner", "degree": "bronze", "count": 1 },
         { "characterId": "valka", "degree": "iron", "count": 1 },
-
         { "characterId": "jimmy", "degree": "iron", "count": 1 },
         { "characterId": "larry_the_cucumber", "degree": "bronze", "count": 1 },
         { "characterId": "igglepiggle", "degree": "iron", "count": 1 },
         { "characterId": "pizza_steve", "degree": "bronze", "count": 1 },
         { "characterId": "belly_bag", "degree": "bronze", "count": 1 },
-
+        { "characterId": "tutter_themouse", "degree": "iron", "count": 1 },
+        { "characterId": "tutter_themouse", "degree": "bronze", "count": 1 },
+        { "characterId": "tutter_themouse", "degree": "sapphire", "count": 1 },
         { "characterId": "best_of_7_token", "degree": "iron", "count": 1 },
         { "characterId": "common_token", "degree": "iron", "count": 4 },
         { "characterId": "common_token", "degree": "bronze", "count": 4 },
@@ -2203,13 +2235,25 @@
         { "characterId": "valka", "degree": "iron", "count": 1 },
         { "characterId": "muscleman", "degree": "iron", "count": 1 },
         { "characterId": "upsy_daisy", "degree": "iron", "count": 1 },
-
         { "characterId": "george_sanderson", "degree": "gold", "count": 1 },
         { "characterId": "james_p_sullivan", "degree": "bronze", "count": 1 },
         { "characterId": "randall", "degree": "pearl", "count": 1 },
         { "characterId": "colette", "degree": "iron", "count": 1 },
+        { "characterId": "James_P._Sullivan", "degree": "silver", "count": 1 },
+        { "characterId": "don_carlton", "degree": "bronze", "count": 1 },
+        { "characterId": "Mike_Wazowski", "degree": "silver", "count": 1 },
+        { "characterId": "Johnny_Worthington", "degree": "iron", "count": 1 },
+        { "characterId": "Johnny_Worthington", "degree": "bronze", "count": 1 },
+        { "characterId": "terri_terryperry", "degree": "iron", "count": 1 },
+        { "characterId": "terri_terryperry", "degree": "bronze", "count": 1 },
+        { "characterId": "art", "degree": "iron", "count": 1 },
+        { "characterId": "art", "degree": "silver", "count": 1 },
+        { "characterId": "slug", "degree": "bronze", "count": 1 },
+        { "characterId": "randall_boggs", "degree": "iron", "count": 1 },
+        { "characterId": "randall_boggs", "degree": "bronze", "count": 1 },
+        { "characterId": "squishy", "degree": "iron", "count": 1 },
+        { "characterId": "squishy", "degree": "bronze", "count": 1 },
 
-        { "characterId": "best_of_7_token", "degree": "iron", "count": 1 },
         { "characterId": "rare_token", "degree": "iron", "count": 4 },
         { "characterId": "common_token", "degree": "bronze", "count": 3 }
       ]
@@ -2749,11 +2793,12 @@
       "outcomes": [
         { "characterId": "common_token", "chance": "49.9%" },
         { "characterId": "rare_token", "chance": "29.9%" },
-        { "characterId": "epic_token", "chance": "15%" },
+        { "characterId": "epic_token", "chance": "14.9%" },
         { "characterId": "legendary_token", "chance": "4.9%" },
         { "characterId": "never_token", "chance": "0.1%" },
         { "characterId": "split_token", "chance": "0.1%" },
-        { "characterId": "best_of_7_token", "chance": "0.1%" }
+        { "characterId": "best_of_7_token", "chance": "0.1%" },
+        { "characterId": "any_pack_token", "chance": "0.1%" }
       ]
     },
     {
